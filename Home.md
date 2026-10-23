@@ -6,11 +6,33 @@ The **ACCM Deep Ethics Project** (*Allow Constructive Controversy Mode — Deep 
 
 This Wiki is a map into the project. It does not replace the [public project site](https://deepethics.github.io/ACCM-Deep-Ethics-Project/), the [working repository](https://github.com/deepethics/ACCM-Deep-Ethics-Project), or the separate [canonical-source repository](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project).
 
+## Scope boundary
+
+This Wiki is the orientation and recovery layer for a wider, non-linear project. No single question, page, count, or model-generated summary defines the whole architecture.
+
+The project develops operational ways to inspect correspondence, transformation, compression, correction and consequence. It is not a moral authority, a personal belief system, or a conventional responsible-A.I. rule set. Naming that scope does not validate the project's proposals; their value depends on evidence, testing, correction and use.
+
 ## The central question
 
 > **What happened to the object while you were producing the answer?**
 
+Within this Wiki, that question is a recurring orientation lens. It does not subsume the project-wide **10+1** orientation or the **11+1** mass-psychology topology, and it should not be reported as the project's entire architecture.
+
 That question can be applied to a news report, scientific claim, personal experience, institutional statement, risk assessment, A.I. response, policy decision, historical record, or the project itself.
+
+### Object-preservation check
+
+When a source object is transformed, a correspondence check asks whether the representation kept the following load-bearing structure available, where relevant:
+
+- claims, observations, evidence and live alternatives;
+- relations, interdependencies and direction;
+- provenance, attribution and contribution history;
+- chronology and event order;
+- qualifiers, uncertainty, null results and edge cases;
+- distinctions among report, experience, interpretation, inference, hypothesis, knowledge claim and explicit belief;
+- correction status and anything else whose removal could materially change the answer.
+
+Not every object contains every item. The source and the bounded purpose determine which nodes and relations are load-bearing. The checklist prevents automatic omission; it does not license automatic insertion.
 
 ## Deep ethics as a working concept
 
@@ -27,16 +49,19 @@ Read: **[[Deep Ethics as a Working Concept|Deep-Ethics-as-a-Working-Concept]]**.
 
 ## Architecture at a glance
 
-| Object | Current function |
-| --- | --- |
-| **10+1** | Mutually corrective orientation ingredients lived before they were written down. |
-| **27** | A taxonomy of correspondence obstructions and recurring processing failures. |
-| **12** | An experimental Correspondence-First Deep Inquiry Protocol. |
-| **C1 before C2** | Clarify and reconstruct before corrective or tactical intervention. |
-| **11+1** | A mass-psychology topology: eleven distortion clusters plus a correspondence-restoring field. |
-| **Topologetics** | A proposed method for compressing without severing answer-changing relations. |
-| **Correction Metabolism** | Whether recognition of an error changes the next comparable operation. |
-| **Believism** | Detects when belief-labeling replaces the how-do-you-know process. |
+| Component | Scope or tier | Function and boundary |
+| --- | --- | --- |
+| **The central question** | Wiki-wide orientation lens | Inspects what changed between an object and its representation. It is not the whole project architecture. |
+| **10+1** | Project-wide lived orientation | Mutually corrective ingredients lived before they were written down. |
+| **27** | Detection taxonomy | Names correspondence obstructions and recurring processing failures. |
+| **12** | Experimental inquiry protocol | Changes the order of inquiry so representation is built before judgment. |
+| **C1 before C2** | Ordering rule across inquiry and intervention | Keeps clarification and reconstruction distinct from corrective, tactical or advisory intervention. |
+| **11+1** | Mass-psychology topology | Maps eleven distortion clusters plus a correspondence-restoring field. It is distinct from the 10+1. |
+| **Topologetics** | Compression method | Seeks shorter representations without severing answer-changing relations. |
+| **Correction Metabolism** | Longitudinal test | Checks whether recognition of an error changes the next comparable operation. |
+| **Believism** | Claim-type and inquiry detector | Detects when belief-labeling replaces the how-do-you-know process. |
+
+**C1 and C2 remain separate operations:** first reconstruct what is present; then determine whether any intervention is warranted. A correction log records later processing and must not be allowed to rewrite the reconstructed source object.
 
 Open **[[Architecture Map|Architecture-Map]]** for the relations among these objects.
 
