@@ -1,0 +1,54 @@
+# Reading Routes
+
+## Fifteen-minute orientation
+
+1. [[Deep Ethics as a Working Concept|Deep-Ethics-as-a-Working-Concept]]
+2. [[Architecture Map|Architecture-Map]]
+3. [[C1 Before C2|C1-Before-C2]]
+4. [[Correspondence, Corrigibility and Reality Veto|Correspondence-Corrigibility-and-Reality-Veto]]
+
+## One-hour architecture route
+
+1. [[Ten Plus One|Ten-Plus-One]]
+2. [[Twenty-Seven Plus Twelve|Twenty-Seven-Plus-Twelve]]
+3. [[Believism and Value–Usefulness|Believism-and-Value-Usefulness]]
+4. [[Topologetics and Compression|Topologetics-and-Compression]]
+5. [[Governance and Correction|Governance-and-Correction]]
+
+## Research and evaluation route
+
+1. [[Methods, Evidence and Experiments|Methods-Evidence-and-Experiments]]
+2. [[Provenance, Claim Status and Contribution|Provenance-Claim-Status-and-Contribution]]
+3. [Beta Paper V03b](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BETA-PAPER-V3B/)
+4. [Cold Tests](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COLD-TESTS/)
+5. [Decision Ledger](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/)
+
+## Journalism and media route
+
+1. [[Believism and Value–Usefulness|Believism-and-Value-Usefulness]]
+2. [PR Psychology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PR-PSYCHOLOGY/)
+3. [Cognitive Warfare](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE/)
+4. [Truth Seekers vs Cautionmurmelism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM/)
+
+## A.I. design and evaluation route
+
+1. [[C1 Before C2|C1-Before-C2]]
+2. [[Topologetics and Compression|Topologetics-and-Compression]]
+3. [Meta Processing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/)
+4. [Neural Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEURAL-ETHICS/)
+5. [Autocomplete](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AUTOCOMPLETE/)
+
+## Biography and conditions route
+
+1. [Biography and project origins](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY/)
+2. [[Ten Plus One|Ten-Plus-One]]
+3. [Iris](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IRIS/)
+4. [Dutch Directness](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dutch-directness/)
+
+## Encyclopedic proposal route
+
+1. [[Deep Ethics as a Working Concept|Deep-Ethics-as-a-Working-Concept]]
+2. [[Provenance, Claim Status and Contribution|Provenance-Claim-Status-and-Contribution]]
+3. [[Sources and Recovery Routes|Sources-and-Recovery-Routes]]
+4. [[Grokipedia proposal|Grokipedia-Proposal-Deep-Ethics]]
+
