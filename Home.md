@@ -55,9 +55,9 @@ Read: **[[Deep Ethics as a Working Concept|Deep-Ethics-as-a-Working-Concept]]**.
 | **10+1** | Project-wide lived orientation | Mutually corrective ingredients lived before they were written down. |
 | **27** | Detection taxonomy | Names correspondence obstructions and recurring processing failures. |
 | **12** | Experimental inquiry protocol | Changes the order of inquiry so representation is built before judgment. |
-| **C1 before C2** | Ordering rule across inquiry and intervention | Keeps clarification and reconstruction distinct from corrective, tactical or advisory intervention. |
+| **C1 before C2** | Ordering rule across inquiry and intervention | Uses clarification, comparison and exploration before an intervention gains authority. |
 | **11+1** | Mass-psychology topology | Maps eleven distortion clusters plus a correspondence-restoring field. It is distinct from the 10+1. |
-| **Topologetics** | Compression method | Seeks shorter representations without severing answer-changing relations. |
+| **Topologetics** | Relational preservation | Follows answer-changing relations through summaries, expansion, retrieval and transfer. |
 | **Correction Metabolism** | Longitudinal test | Checks whether recognition of an error changes the next comparable operation. |
 | **Believism** | Claim-type and inquiry detector | Detects when belief-labeling replaces the how-do-you-know process. |
 
@@ -79,3 +79,14 @@ The project is an evolving public research and sense-making experiment. It does 
 > **John has veto power over project drift. Reality has veto power over John.**
 
 See **[[Governance and Correction|Governance-and-Correction]]**, **[[Provenance, Claim Status and Contribution|Provenance-Claim-Status-and-Contribution]]**, and **[[Sources and Recovery Routes|Sources-and-Recovery-Routes]]**.
+
+## Current process and investigation routes
+
+**Orientation update · 30 October 2026.** These routes connect the existing foundation to the project's developed research pages:
+
+- [[Intelligence Properties and 1888|Intelligence-Properties-and-1888]] — examine judgment, inquiry, learning, adaptation and corrigibility in actual conduct.
+- [[Process Quality and Reciprocal Scrutiny|Process-Quality-and-Reciprocal-Scrutiny]] — connect Process Quality Calibration Evaluation, Symmetric Grace and the DEDDA correspondence-witness concept.
+- [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]] — follow assessments, treatment, later evidence, repair and the next comparable case.
+- [[Controversy Inquiry and Source Recovery|Controversy-Inquiry-and-Source-Recovery]] — enter the 5G, health and search-inquiry archives through their sources, questions and access records.
+
+The [Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/) page keeps room to understand, freedom to explore and responsibility for the next move together. [Beyond Agreemurmelism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism/) asks what agreement or disagreement contributes to that work.
