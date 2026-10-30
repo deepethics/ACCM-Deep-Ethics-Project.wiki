@@ -14,6 +14,7 @@
 - [[Ten Plus One|Ten-Plus-One]]
 - [[Twenty-Seven Plus Twelve|Twenty-Seven-Plus-Twelve]]
 - [[C1 Before C2|C1-Before-C2]]
+- [[Intelligence Properties and 1888|Intelligence-Properties-and-1888]]
 
 **Methods and audits**
 
@@ -21,6 +22,9 @@
 - [[Believism and Value–Usefulness|Believism-and-Value-Usefulness]]
 - [[Topologetics and Compression|Topologetics-and-Compression]]
 - [[Methods, Evidence and Experiments|Methods-Evidence-and-Experiments]]
+- [[Process Quality and Reciprocal Scrutiny|Process-Quality-and-Reciprocal-Scrutiny]]
+- [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]]
+- [[Controversy Inquiry and Source Recovery|Controversy-Inquiry-and-Source-Recovery]]
 - [[Provenance, Claim Status and Contribution|Provenance-Claim-Status-and-Contribution]]
 
 **Stewardship and use**
