@@ -49,3 +49,6 @@ Read the full [Believism page](https://deepethics.github.io/ACCM-Deep-Ethics-Pro
 
 The project becomes useful when these boundaries govern the next operation.
 
+## Bring one concrete object
+
+A single disputed paragraph, summary, correction or source capture is enough to begin. [[Process Quality and Reciprocal Scrutiny|Process-Quality-and-Reciprocal-Scrutiny]] offers a bounded comparison; [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]] follows what happens after correction. [[Controversy Inquiry and Source Recovery|Controversy-Inquiry-and-Source-Recovery]] supplies source-linked examples, while [[Intelligence Properties and 1888|Intelligence-Properties-and-1888]] explains the wider property field.
