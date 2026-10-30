@@ -60,3 +60,12 @@ A valid null is informative when the test could have detected the proposed effec
 
 Recovery routes: [Experiments](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/), [Cold Tests](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COLD-TESTS/), and [Beta Paper V03b](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BETA-PAPER-V3B/).
 
+## Longitudinal and source-recovery designs
+
+[[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]] adds a prospective register of competing assessments and a next-case transfer test. Freeze what was available at the initial time, compare later evidence, and inspect changes in both conclusions and procedure. Include warranted flags, mistaken warnings, mixed cases and null results in the denominator.
+
+[[Process Quality and Reciprocal Scrutiny|Process-Quality-and-Reciprocal-Scrutiny]] connects a matched attribution comparison to the evaluator's own governing rule. Hold content and defect constant while varying stated status; record reconstruction, retained value, reasons, intervention and correction access. The result can reveal a difference, a justified difference or no material difference.
+
+[[Controversy Inquiry and Source Recovery|Controversy-Inquiry-and-Source-Recovery]] supplies an access discipline for long archives. A public post's text, an embedded item's identifier, a screenshot and an underlying publication are different source layers. Capture their relationship before interpreting a combined result.
+
+These are operational research directions. Preserve prompts, versions, source packets, scoring rules and independent checks needed to distinguish a local success from transferable performance.
