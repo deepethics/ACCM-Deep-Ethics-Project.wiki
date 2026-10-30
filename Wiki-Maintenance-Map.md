@@ -41,3 +41,8 @@ At each material update, verify:
 
 Keep public editing restricted to collaborators unless John deliberately changes that policy. External corrections can arrive through issues or the public Forum, preserving review before publication.
 
+## October 30, 2026 maintenance pass
+
+The Wiki now has **24 reader-facing pages**, plus its shared sidebar and footer. Four new orientation pages connect intelligence properties, process quality and reciprocal scrutiny, longitudinal correction, and source recovery. C1 wording follows the October 28 clarification; the Asymmetric Grace glossary entry now identifies the diagnosed imbalance separately from valued Symmetric Grace. Existing source hierarchy, historical records and the Grokipedia submission packet remain available.
+
+Future updates to these pages should follow their actual source changes. Check that broad clarification stays broader than question-asking, proposed instruments retain their status, and a source-recovery inventory is represented at its declared access level. The separate Wiki repository also needs its own backup and publication verification.
