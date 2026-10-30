@@ -1,6 +1,6 @@
 # Topologetics and Compression
 
-**Topologetics** is a proposed method for producing deep-ethical topological summaries: shorter representations that preserve the purpose-relevant nodes, relations, direction, qualifiers, provenance and correction status of a source object.
+**Topologetics** develops deep-ethical topological summarization and relational preservation: keeping purpose-relevant nodes, relations, direction, qualifiers, provenance and correction status available through interpretation, compression, expansion, retrieval and transfer. The purpose determines the needed resolution.
 
 ## Why ordinary summary can fail
 
@@ -42,3 +42,8 @@ That prediction can be tested across models and compression ratios.
 
 Read the developing research page: [Topologetics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/).
 
+## Compare the changed relation
+
+The current [VCRAS signature trajectory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS/) connects source, representation, evaluation, consequence and later repair. A fuller signature can retain nodes, edges, qualifiers, claim status, provenance, time, asymmetries, repair routes and available next moves.
+
+An expansion may recover a missing relation; a shorter version may preserve everything needed for a bounded purpose. Compare the resulting object and its uses. [[Process Quality and Reciprocal Scrutiny|Process-Quality-and-Reciprocal-Scrutiny]] examines the evaluation; [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]] follows the trajectory over time.
