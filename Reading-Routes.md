@@ -52,3 +52,20 @@
 3. [[Sources and Recovery Routes|Sources-and-Recovery-Routes]]
 4. [[Grokipedia proposal|Grokipedia-Proposal-Deep-Ethics]]
 
+## Intelligence properties and process quality
+
+1. [[Intelligence Properties and 1888|Intelligence-Properties-and-1888]]
+2. [[C1 Before C2|C1-Before-C2]]
+3. [[Process Quality and Reciprocal Scrutiny|Process-Quality-and-Reciprocal-Scrutiny]]
+4. [Meta Processing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/)
+
+## Competing assessments and later correction
+
+1. [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]]
+2. [Asymmetric Grace and Bidirectional Scrutiny](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace/)
+3. [Correction Metabolism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/)
+4. [[Controversy Inquiry and Source Recovery|Controversy-Inquiry-and-Source-Recovery]]
+
+## A practical source-recovery route
+
+Choose one case and source passage through [[Controversy Inquiry and Source Recovery|Controversy-Inquiry-and-Source-Recovery]]. Recover the underlying material, record what it changes and use [[Contributing and Corrections|Contributing-and-Corrections]] to make the update inspectable. Keep useful contributions, unresolved findings and successful repairs available alongside detected errors.
