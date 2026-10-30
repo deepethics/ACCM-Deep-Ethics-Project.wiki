@@ -40,3 +40,14 @@ Yes. Evidence-based correction is welcome. Divergent projects can fork the work 
 
 Ask: **What happened to the object while the answer was being produced, and did the correction change what happened next?**
 
+## Why does 1888 appear beside modern A.I. work?
+
+It is the setting of a thought experiment that asks which properties belong to intelligence before current product vocabulary enters. [[Intelligence Properties and 1888|Intelligence-Properties-and-1888]] connects that inquiry to observable judgment, learning, correction and consequence sensitivity.
+
+## Does a flag explain why the flag was warranted?
+
+The feature that triggered attention and the evidence warranting an intervention are separate records. [[Process Quality and Reciprocal Scrutiny|Process-Quality-and-Reciprocal-Scrutiny]] examines both and keeps the evaluator's rule open to correction.
+
+## Does later vindication repair the earlier treatment?
+
+It creates an opportunity to examine repair. [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]] follows the affected representation, decisions, people, downstream copies and next comparable case separately.
