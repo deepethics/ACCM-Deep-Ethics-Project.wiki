@@ -12,10 +12,10 @@ The **10+1** describes mutually corrective lived ingredients: self-honesty, open
 
 - The **27** names recurring correspondence obstructions.
 - The **12** changes the order of inquiry so representation is built before judgment.
-- **C1 before C2** prevents correction from acquiring authority before clarification.
+- **C1 before C2** keeps intervention answerable to clarification, including source recovery, comparison, exploration and answer-changing questions.
 - **Believism** detects the replacement of knowledge routes with belief labels.
 - **Meta Processing** examines what occurs between intent or instruction and result or effect.
-- **Topologetics** checks whether compression preserved the needed nodes and edges.
+- **Topologetics** checks whether interpretation, compression, expansion and transfer preserved the needed nodes and edges.
 
 ### 3. Longitudinal correction
 
@@ -27,19 +27,20 @@ The **10+1** describes mutually corrective lived ingredients: self-honesty, open
 
 ## Relation map
 
-```text
-10+1 orientation
-      ↓
-C1 reconstruction → 27 obstruction scan → 12-stage inquiry
-      ↓                     ↓                    ↓
-claim-type fidelity → Topologetics → representation
-      ↓                                      ↓
-evidence and alternatives ← comparison → consequences
-      ↓                                      ↓
-Delta Processing → correction → next-operation test
-      ↓
-governance, provenance and reality veto
+```mermaid
+flowchart TD
+  A["10+1 orientation"] --> B["C1 clarification and exploration"]
+  B --> C["Representation and evaluation"]
+  C --> D["Action and consequences"]
+  D --> E["Correction and next-case comparison"]
+  E --> B
+  P["1888 intelligence properties"] -.-> B
+  Q["PQCE and reciprocal scrutiny"] -.-> C
+  T["Topologetics and provenance"] -.-> C
+  V["VCRAS longitudinal record"] -.-> E
 ```
+
+This is one recovery map. Each linked operation retains its own job, source and scope.
 
 ## Counts that must remain distinct
 
@@ -65,3 +66,11 @@ Older source files may preserve earlier aggregate wording. Dated source wording 
 
 Continue with [[Ten Plus One|Ten-Plus-One]], [[Twenty-Seven Plus Twelve|Twenty-Seven-Plus-Twelve]], or [[Reading Routes|Reading-Routes]].
 
+## Four connected operations
+
+| Orientation page | Distinct job |
+| --- | --- |
+| [Intelligence Properties and 1888](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Intelligence-Properties-and-1888) | Ask which properties of intelligence become operative in the work. |
+| [Process Quality and Reciprocal Scrutiny](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Process-Quality-and-Reciprocal-Scrutiny) | Examine how the evaluation gains authority and how it can be corrected. |
+| [Longitudinal Correction and VCRAS](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Longitudinal-Correction-and-VCRAS) | Trace treatment, later evidence, repair and procedural transfer. |
+| [Controversy Inquiry and Source Recovery](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Controversy-Inquiry-and-Source-Recovery) | Recover case material with its qualifiers, provenance and access status. |
