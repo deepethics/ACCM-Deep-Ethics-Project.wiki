@@ -90,3 +90,7 @@ See **[[Governance and Correction|Governance-and-Correction]]**, **[[Provenance,
 - [[Controversy Inquiry and Source Recovery|Controversy-Inquiry-and-Source-Recovery]] — enter the 5G, health and search-inquiry archives through their sources, questions and access records.
 
 The [Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/) page keeps room to understand, freedom to explore and responsibility for the next move together. [Beyond Agreemurmelism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism/) asks what agreement or disagreement contributes to that work.
+
+## Local intelligence and operating-environment research
+
+[[Local AI and DeepEthicalOS|Local-AI-and-DeepEthicalOS]] connects the DEANO triad, attention power, static/dynamic bridge and local-compute candidates to source-preserving correction experiments. Follow this route for the October 31 Omarchy, Herdr, Fury and WiCi integration; implementation proposals and observed results retain separate status.
