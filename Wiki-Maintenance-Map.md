@@ -46,3 +46,7 @@ Keep public editing restricted to collaborators unless John deliberately changes
 The Wiki now has **24 reader-facing pages**, plus its shared sidebar and footer. Four new orientation pages connect intelligence properties, process quality and reciprocal scrutiny, longitudinal correction, and source recovery. C1 wording follows the October 28 clarification; the Asymmetric Grace glossary entry now identifies the diagnosed imbalance separately from valued Symmetric Grace. Existing source hierarchy, historical records and the Grokipedia submission packet remain available.
 
 Future updates to these pages should follow their actual source changes. Check that broad clarification stays broader than question-asking, proposed instruments retain their status, and a source-recovery inventory is represented at its declared access level. The separate Wiki repository also needs its own backup and publication verification.
+
+## October 31, 2026 implementation-route update
+
+Added Local AI and DeepEthicalOS as a compact orientation page, with Home, Reading Routes and sidebar recovery links. The Wiki now contains **25 reader-facing pages**, plus sidebar and footer. Preserve the broader architecture, source hierarchy and existing proposal packet. Future implementation updates should distinguish changed hardware or interfaces from process-quality results and follow material corrections into the linked source pages.
