@@ -27,6 +27,10 @@
 - [[Controversy Inquiry and Source Recovery|Controversy-Inquiry-and-Source-Recovery]]
 - [[Provenance, Claim Status and Contribution|Provenance-Claim-Status-and-Contribution]]
 
+**Local implementation research**
+
+- [[Local AI and DeepEthicalOS|Local-AI-and-DeepEthicalOS]]
+
 **Stewardship and use**
 
 - [[Governance and Correction|Governance-and-Correction]]
