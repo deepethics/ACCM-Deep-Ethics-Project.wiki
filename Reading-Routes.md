@@ -69,3 +69,12 @@
 ## A practical source-recovery route
 
 Choose one case and source passage through [[Controversy Inquiry and Source Recovery|Controversy-Inquiry-and-Source-Recovery]]. Recover the underlying material, record what it changes and use [[Contributing and Corrections|Contributing-and-Corrections]] to make the update inspectable. Keep useful contributions, unresolved findings and successful repairs available alongside detected errors.
+
+## Local AI and a testable operating environment
+
+1. [[Intelligence Properties and 1888|Intelligence-Properties-and-1888]] and [[Ten Plus One|Ten-Plus-One]] — the property field and mutually correcting orientation.
+2. [[Local AI and DeepEthicalOS|Local-AI-and-DeepEthicalOS]] — triad, attention, retained context and proposed host components.
+3. [DeepEthicalOS candidate tests](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPETHICALOS/#candidate-tests) and [Herdr](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HERDR/) — separate runtime continuity from correction transfer.
+4. [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]] — follow dependent repairs and the next unfamiliar encounter.
+
+Start with one source and a bounded comparison. Retain the original, actual access, authorization and remaining disagreement; include a useful no-change case.
