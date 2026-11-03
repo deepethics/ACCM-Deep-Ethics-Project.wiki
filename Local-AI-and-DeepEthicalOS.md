@@ -36,3 +36,15 @@ Compare source fidelity, useful discovery, permission correspondence, correction
 Continue with [[Process Quality and Reciprocal Scrutiny|Process-Quality-and-Reciprocal-Scrutiny]], [[Methods, Evidence and Experiments|Methods-Evidence-and-Experiments]] and the [full candidate tests](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPETHICALOS/#candidate-tests).
 
 **Source and status:** compact orientation to developed project pages checked 31 October 2026. John Kuhles supplies the project direction and originating questions; attributed A.I. contributions and page-specific synthesis remain recoverable in the full sources. This Wiki entry describes a conceptual architecture and proposed tests, with no implementation trial results claimed.
+
+## Practical candidates and a small companion
+
+**3 November 2026 source update.** [Tweaking Tools](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TWEAKING-TOOLS/) distinguishes changes to the workspace, memory/retrieval, harness, instructions, inference and Deep Ethical calibration. Its seventeen identifiable candidates retain source dates, maintenance states and proposed jobs. Tool installation and comparative project trials remain future work in that publication.
+
+The [LFM3 companion proposal](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TWEAKING-TOOLS/#lfm3-companion) explores a small local explainer with a versioned reference pack, source lookup, participant controls and an optional participant-selected handoff. A useful first comparison uses the same pack directly, the small model alone and the model with retrieval. Examine newcomer understanding and next-step usefulness alongside invented links/quotations, qualifier survival, correction transfer, device costs and human repair effort.
+
+The [16 Anchor Ethics counsel](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TWEAKING-TOOLS/#anchor-counsel) can reveal a missed relation, consent question or appropriate pause. Participation, local history and case sharing remain voluntary. Technical permissions and rollback need implementation separately from the advisor's reasoning.
+
+A change in refusal frequency, a longer-running process and a faithfully represented answer are different observations. The source's refusal-direction discussion keeps the intervention, its original measurements and the wider correspondence question distinguishable.
+
+[[Goals, Coordination and Selection|Goals-Coordination-and-Selection]] supplies the changing-mission and two-history sketch. [[Expansion, Dialogue and Play|Expansion-Dialogue-and-Play]] asks what a local interaction enables and how much restoration it costs. Thousands or millions of local deployments remain a distribution/research horizon, with useful diversity and correction sharing to be examined in actual use.
