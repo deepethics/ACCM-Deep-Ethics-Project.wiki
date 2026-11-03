@@ -34,3 +34,13 @@ The witness's own findings remain open to correction. A bounded finding belongs 
 Continue with [[Provenance, Claim Status and Contribution|Provenance-Claim-Status-and-Contribution]] and [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]].
 
 **Source and status:** orientation to the linked public working pages, checked 30 October 2026. Instrument design, observed specimens and empirical validation remain distinguishable.
+
+## Selection, comparison and the cost of repair
+
+[Ethical Blind Spots](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS/) distinguishes an openly declared source-selection policy from a finding about a source's conduct. Funding, co-authorship, appointments, appearances and inferred influence require different records. Sincere participants and the arrangements they carry also remain distinguishable. The same examination reaches an A.I. that announces independence or completed screening without showing the corresponding investigation.
+
+[Expanding vs Flattening](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPANDING-VS-FLATTENING/#compared-to-what) extends reciprocity into the comparison itself: useful for whom, compared with which alternative, under whose authority and with what opportunity to challenge it? An audit anchor can stabilize examination while remaining corrigible. A finding and the warrant for imposing a consequence have separate jobs.
+
+The dialogue makes **restoration burden** visible: who had to identify a phantom claim, restore a passage or repeat a correction before useful assistance became available? Record that effort alongside a successful final answer. A corrected answer can preserve the contribution and its cost; later treatment tests whether the repair acquired governing influence.
+
+The positive continuation matters too. [[Expansion, Dialogue and Play|Expansion-Dialogue-and-Play]] follows relationships newly available after a mismatch is repaired. A valid no-change result can leave an inquiry usable; a useful discovery can move it further.
