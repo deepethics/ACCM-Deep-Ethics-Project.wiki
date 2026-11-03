@@ -78,3 +78,20 @@ Choose one case and source passage through [[Controversy Inquiry and Source Reco
 4. [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]] — follow dependent repairs and the next unfamiliar encounter.
 
 Start with one source and a bounded comparison. Retain the original, actual access, authorization and remaining disagreement; include a useful no-change case.
+
+## Goals, changing missions and selection
+
+1. [[Goals, Coordination and Selection|Goals-Coordination-and-Selection]] — distinguish the 44-goal map, ten operational doors, 10+1 and proposed coordination roles.
+2. [44 Project Goals](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/) — recover each goal and its dependencies.
+3. [[Provenance, Claim Status and Contribution|Provenance-Claim-Status-and-Contribution]] — inspect assignment and transformation histories, raw reports and mediated agreement.
+4. [[Local AI and DeepEthicalOS|Local-AI-and-DeepEthicalOS]] — connect locally chosen purposes with retained sources and next-case correction.
+
+## Expanding an encounter
+
+1. [[Expansion, Dialogue and Play|Expansion-Dialogue-and-Play]] — follow useful discovery, lived calibration, the audit of comparisons and humor.
+2. [Expanding vs Flattening](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPANDING-VS-FLATTENING/) — full dialogue, omissions review, restored context and dam/topology exchange.
+3. [Same states](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#same-states-mathematical-menagerie) — a playable mathematical encounter with correction and contribution credits visible.
+
+## From a tool or source choice to a useful next move
+
+[Tweaking Tools](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TWEAKING-TOOLS/) connects candidate software and local companions to bounded comparisons. [Ethical Blind Spots](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS/) follows source-selection policy, institutional relationships, sincere participants and the evaluator's own screening claims. Continue through [[Methods, Evidence and Experiments|Methods-Evidence-and-Experiments]] when a comparison has a practical job.
