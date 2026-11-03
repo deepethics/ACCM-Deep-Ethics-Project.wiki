@@ -47,3 +47,13 @@ If the method requires acceptance of the founder’s identity or personal experi
 
 Read: [Provenance](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROVENANCE/) and [Biography](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY/).
 
+
+## Selection, authorship and the later correction
+
+[[Goals, Coordination and Selection|Goals-Coordination-and-Selection]] preserves **assignment history** alongside **transformation history**. The first records why a question, source or mission entered the field; the second follows how its representation changed. Raw reports remain available beside a synthesis, with selection criteria, exclusions and disagreement visible.
+
+[Expanding vs Flattening](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPANDING-VS-FLATTENING/#selection-and-omissions) records that earlier working files were consulted selectively, rather than in full. Its later context restoration preserves a complete supplied passage instead of retrospectively claiming the first extract was complete. Thematic arrangement and chronological order also have different jobs.
+
+[Same states](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#same-states-contributors) supplies a concrete authorship repair. Commissioning, directing, relaying model contributions, writing mathematics, implementing files and packaging an app remain identifiable activities. John identified Grok 4.7 Expert Build as the main assisting A.I., with Google A.I.; the source separately records GPT 6.1 Sol Pro A.I.'s contributions and leaves individual file authorship unspecified.
+
+A correction should reach the dependent caption, credit, recommendation or synthesis while its earlier footprint remains recoverable. Repeated model agreement around a shared phrase can be mediated convergence; inspect the source route before counting it as independent confirmation.
