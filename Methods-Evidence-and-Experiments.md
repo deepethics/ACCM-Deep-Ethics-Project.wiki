@@ -69,3 +69,22 @@ Recovery routes: [Experiments](https://deepethics.github.io/ACCM-Deep-Ethics-Pro
 [[Controversy Inquiry and Source Recovery|Controversy-Inquiry-and-Source-Recovery]] supplies an access discipline for long archives. A public post's text, an embedded item's identifier, a screenshot and an underlying publication are different source layers. Capture their relationship before interpreting a combined result.
 
 These are operational research directions. Preserve prompts, versions, source packets, scoring rules and independent checks needed to distinguish a local success from transferable performance.
+
+## New comparisons and positive contribution
+
+**3 November 2026 orientation.** The newer sources add concrete research routes:
+
+| Source | Comparison or observation | Status to retain |
+| --- | --- | --- |
+| [Expanding vs Flattening](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPANDING-VS-FLATTENING/) | Follow a correction into a useful new relation; compare full field cue, debranded properties, uncued task and later unfamiliar task. | The dialogue is an unfolding local specimen; the four conditions are proposed, with other changing conditions still to examine. |
+| [Tweaking Tools companion trial](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TWEAKING-TOOLS/#companion-trial) | Same reference pack used directly, model alone and model with retrieval. | Proposed project trial; upstream demonstrations retain their own source and scope. |
+| [Ethical Blind Spots](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS/#candidate-investigation) | Trace one programme/decision; vary attribution while holding the argument constant. | Documented relationships, editorial selection and inferred influence have separate records. |
+| [Same states](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#same-states-repairs) | Compare captions and inverse controls with the arithmetic actually executed. | A published, playable educational prototype with specific repairs; novelty of mathematics remains a separate question. |
+
+Useful discovery, recovery of a previously missing relation and reduced human restoration effort deserve observations alongside error counts. Compare the actual source, next move and cost. Appreciation, a self-report of governance and a later behavioral result remain different records.
+
+### Retrieval parallax
+
+The supplied goals compilation develops a comparative retrieval method: preserve the original query, record visible rewrites, modes, dates, filters and unavailable sources, capture raw results before synthesis, and compare inclusion, ranking, extraction and framing across engines. Investigate the differing evidence fields rather than electing a winning authority. “Not surfaced here” retains the search perimeter.
+
+[Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) provides the public recovery route. Candidate “Obstruction 28 / Stage −1” language in the working compilation stays a candidate extension; it does not silently change the canonical 27+12.
