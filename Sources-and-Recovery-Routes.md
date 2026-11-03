@@ -39,3 +39,21 @@ Absence from a summary or evaluator’s accessible representation is not automat
 ## Recover the Wiki separately
 
 GitHub stores this Wiki in a separate Git repository: `https://github.com/deepethics/ACCM-Deep-Ethics-Project.wiki.git`. A main-repository file ZIP alone does not include it. For an exact backup, record both repository commit identifiers and preserve the Wiki files separately. A Git bundle can also preserve reachable history; a file snapshot serves the readable-copy job. Keep the archive's own scope and verification record with it.
+
+## Goals, dialogue and practical-tool sources
+
+**Recovery update · 3 November 2026.**
+
+| Need | Fuller source |
+| --- | --- |
+| Detailed goals and ten operational doors | [44 Project Goals public draft](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/) |
+| Dynamic coordination and selection history | [[Goals, Coordination and Selection|Goals-Coordination-and-Selection]] and its linked public draft |
+| Lived calibration, omissions and restored context | [Expanding vs Flattening](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPANDING-VS-FLATTENING/) |
+| A playable example with corrected captions and attribution | [Same states on Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#same-states-mathematical-menagerie) |
+| Software candidates and small local companion | [Tweaking Tools](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TWEAKING-TOOLS/) |
+| Institutional source relationships and screening claims | [Ethical Blind Spots](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS/) |
+| Comparative retrieval and correction of an erroneous defect attribution | [Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) |
+
+The working files supplied for this refresh include an extended Cold-Start Extraction Pack and the 44-goals/ten-operational-goals/team compilation. They are mixed-status recovery material: dated core, later developments, originating comments, attributed model responses and corrections. Use the public sources above for current wording; preserve the date and contribution layer when drawing on an older passage.
+
+The live HTML, its included source files and the dated PDF can represent different edition states. Follow the page's displayed PDF snapshot date and source history when a later section is absent from that snapshot.
