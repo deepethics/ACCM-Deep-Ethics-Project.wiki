@@ -11,6 +11,7 @@
 
 - [[Deep Ethics as a Working Concept|Deep-Ethics-as-a-Working-Concept]]
 - [[Architecture Map|Architecture-Map]]
+- [[Goals, Coordination and Selection|Goals-Coordination-and-Selection]]
 - [[Ten Plus One|Ten-Plus-One]]
 - [[Twenty-Seven Plus Twelve|Twenty-Seven-Plus-Twelve]]
 - [[C1 Before C2|C1-Before-C2]]
@@ -21,6 +22,7 @@
 - [[Correspondence, Corrigibility and Reality Veto|Correspondence-Corrigibility-and-Reality-Veto]]
 - [[Believism and Value–Usefulness|Believism-and-Value-Usefulness]]
 - [[Topologetics and Compression|Topologetics-and-Compression]]
+- [[Expansion, Dialogue and Play|Expansion-Dialogue-and-Play]]
 - [[Methods, Evidence and Experiments|Methods-Evidence-and-Experiments]]
 - [[Process Quality and Reciprocal Scrutiny|Process-Quality-and-Reciprocal-Scrutiny]]
 - [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]]
