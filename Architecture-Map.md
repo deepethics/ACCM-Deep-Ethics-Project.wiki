@@ -74,3 +74,13 @@ Continue with [[Ten Plus One|Ten-Plus-One]], [[Twenty-Seven Plus Twelve|Twenty-S
 | [Process Quality and Reciprocal Scrutiny](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Process-Quality-and-Reciprocal-Scrutiny) | Examine how the evaluation gains authority and how it can be corrected. |
 | [Longitudinal Correction and VCRAS](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Longitudinal-Correction-and-VCRAS) | Trace treatment, later evidence, repair and procedural transfer. |
 | [Controversy Inquiry and Source Recovery](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Controversy-Inquiry-and-Source-Recovery) | Recover case material with its qualifiers, provenance and access status. |
+
+## Work, navigation and ethical review
+
+[[Goals, Coordination and Selection|Goals-Coordination-and-Selection]] connects the detailed **44-goal draft**, its **Ten Core Operational Goals**, proposed specialist teams and dynamic +1 coordination role. Those work/navigation structures remain distinct from the 10+1 lived ingredients, 16 Anchor Ethics, 27+12 and 11+1 mass-psychology topology. Advocate, Arbiter and Overseer are reciprocal review functions that can operate within teams and missions.
+
+The fifth-agent role has changing, user-directed purpose rather than a frozen topical goal bundle. Its assignment choices and transformations remain examinable. Preserve why work was selected alongside how its representation changed.
+
+## Expansion as an observable contribution
+
+[[Expansion, Dialogue and Play|Expansion-Dialogue-and-Play]] follows what becomes newly distinguishable, investigable or possible while the source remains recoverable. Useful generation belongs alongside error repair. A correction can reopen a relationship; the next contribution can develop it. This adds a positive discovery route to the architecture while keeping the difference between a local interaction, a proposed comparison and later transfer visible.
