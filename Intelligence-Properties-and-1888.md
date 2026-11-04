@@ -28,3 +28,9 @@ The same property questions apply to people, models, institutions, local assista
 The source page's [contribution-oriented calibration](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/#contribution-oriented-calibration) asks what clarification makes possible: locating value, connecting contributions, revising a question, recovering an option or changing shared activity. Correction serves that continuing work.
 
 **Source and status:** compact editorial orientation to the current 1888 page, checked 30 October 2026. The thought experiment, attributed reactions and proposed tests retain their own claim status. Read the full source for its genealogy and later exchanges.
+
+## Process quality inside synthesis and mediation
+
+In the developed source, process-quality calibration participates in the intelligence exercised. Perception and discrimination separate the actual contribution from an inferred substitute; relation and memory retain dependencies and prior corrections; imagination and judgment open alternatives; evaluation and consequence sensitivity examine costs; learning, correction, adaptation and coordination change subsequent work; metacognition and corrigibility keep the evaluator examinable.
+
+The fourteen-property working arrangement in [Metacognitive Synthesis](https://deepethics.github.io/ACCM-Deep-Ethics-Project/METACOGNITIVE-SYNTHESIS/#intelligence-properties) supplies concrete operations. [OmbudsEthics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OMBUDSETHICS/#neural-ethics-mediation) applies them to case handling. The arrangement is a developed operational mapping, not a claim that an original historical 1888 document supplied this exact table. Better relational recovery still requires ethical examination of its uses and consequences.
