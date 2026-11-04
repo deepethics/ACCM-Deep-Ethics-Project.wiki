@@ -46,3 +46,10 @@ This Wiki is an orientation layer. When it conflicts with:
 
 Read the public [Governance and Stewardship](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOVERNANCE/) page and [[Wiki Maintenance Map|Wiki-Maintenance-Map]].
 
+## Case authority and bounded stopping
+
+[[OmbudsEthics and Distributed Mediation|OmbudsEthics-and-Distributed-Mediation]] separates standing, contribution state, authority, lifecycle and participation. Permission for intake, evidence comparison, review, publication, representation and execution must retain its actual scope. A finding does not create enforcement authority; expressly delegated powers remain usable within their mandate and review conditions.
+
+[Unownable](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/) keeps renewed challenge available when a material delta gives another examination a job. [Field Condition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION/) preserves valid-unmoved and verified no-change states. Stop a sufficiently completed bounded pass, retain its reasons and reopen when relevant evidence warrants it.
+
+Risk assessment includes who defines hazards, sets tolerability, authorizes exposure, carries consequences and controls reconsideration. Action, refusal, delay and verification all carry possible costs. The evaluator's review burden belongs within that comparison, alongside the errors it might prevent. [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]] follows what later evidence changes in treatment and procedure.
