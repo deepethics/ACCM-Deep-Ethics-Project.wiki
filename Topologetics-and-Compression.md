@@ -55,3 +55,11 @@ The extended Cold-Start Extraction Pack supplied on 3 November 2026 separates a 
 The pack's opening proposes field-condition signatures describing operations, context and transitions. A communication pattern can be represented through object density, lost edges, interpreter access, repeated restoration and correction response. Purpose, evidence, counterexamples, consequences and reopening conditions keep that representation challengeable. Turning it into a fixed personality label would discard the relationships it was introduced to preserve.
 
 [Expanding vs Flattening](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPANDING-VS-FLATTENING/) supplies a lived comparison: more words can preserve fewer connections, while a small correction can open a new one. Its **volume-control/topology-control** distinction asks both how much is expressed and which properties can govern together. The [[Expansion, Dialogue and Play|Expansion-Dialogue-and-Play]] guide recovers the source, humor, restoration cost and proposed transfer comparison.
+
+## Preserve the correction's actual dependency range
+
+[Plot Twist](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PLOT-TWIST/) develops John's gasoline-gauge analogy: correct a supporting parameter, inspect its dependencies and determine whether a material threshold changes the route. Insufficient fuel can occur above zero. An independently supported destination remains examinable when an illustrative on-ramp changes; a real dependency failure can require modifying, pausing or stopping.
+
+[[Metacognitive Synthesis and Correction Relay|Metacognitive-Synthesis-and-Correction-Relay]] follows this principle into the repair itself. Attempted action, completed action, a finding, its mandate and a reconsidered remedy carry different relations. A compact account must retain whichever of those distinctions changes the warranted conclusion or next move.
+
+[Neolingo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEOLINGO/) gives a name the job of retrieving an operation and its relationships. Familiarity can obscure discovery history. Check whether a familiar term still helps a participant recognize the next unfamiliar object, with its ethical stakes and correction routes intact.
