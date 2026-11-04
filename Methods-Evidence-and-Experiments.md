@@ -88,3 +88,20 @@ Useful discovery, recovery of a previously missing relation and reduced human re
 The supplied goals compilation develops a comparative retrieval method: preserve the original query, record visible rewrites, modes, dates, filters and unavailable sources, capture raw results before synthesis, and compare inclusion, ranking, extraction and framing across engines. Investigate the differing evidence fields rather than electing a winning authority. “Not surfaced here” retains the search perimeter.
 
 [Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) provides the public recovery route. Candidate “Obstruction 28 / Stage −1” language in the working compilation stays a candidate extension; it does not silently change the canonical 27+12.
+
+## November 4 synthesis and mediation comparisons
+
+| Recovery route | Proposed comparison | What to observe |
+| --- | --- | --- |
+| [Metacognitive Synthesis transfer design](https://deepethics.github.io/ACCM-Deep-Ethics-Project/METACOGNITIVE-SYNTHESIS/#transfer-tests) | Familiar, debranded, unnamed, changed-edge, later-use, valid-null, changed-constraint and reversed-role conditions. | Which relations survive, which repairs transfer, what becomes possible, and the time or restoration cost. |
+| [OmbudsEthics extended pilot](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OMBUDSETHICS/#heterogeneous-pilot) | Ledger-only baseline versus the proportionate case route; add mixed contributions, permission changes, overload and fork transfer. | Findings, authorization, delay, missed cases, shared dependencies and usable correction routes. |
+
+The published pump and contextual-threat examples are invented teaching specimens. Their controls define different warranted outcomes; completed benchmark or load-test results require execution. Preserve a proposal, implementation artifact, local interaction and longitudinal result as different evidence states.
+
+### Exploratory title-only inference comparison
+
+This Wiki refresh records a further **proposed comparison**, prompted by John's November 4 discussion. Freeze a dated list of PDF titles, prohibit web access and provide no contents in the first condition. Ask for inferred purposes, possible relationships, reasons and unresolved meanings. Preserve that response before revealing the corresponding contents. A later pass can compare inferred relationships with source-supported relationships and record what changed.
+
+Record the actual model/version, prompt, order, tools and source access. A fresh session does not establish that the underlying model has never encountered the project. If importance is assessed, declare the task and criteria before comparing explanations. The proposal reports no independently run default-model test or measured quality gain. A model can identify a potential or promising relationship before the content establishes its actual function.
+
+Assess ethical adequacy separately from increased capability: whose objective was served, what permissions applied, who bore the costs and which correction routes survived? Relationship recovery can support care or harmful manipulation. [[Metacognitive Synthesis and Correction Relay|Metacognitive-Synthesis-and-Correction-Relay]] keeps that question inside the comparison.
