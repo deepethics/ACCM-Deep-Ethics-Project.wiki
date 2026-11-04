@@ -109,3 +109,11 @@ The 10+1 remains the interacting orientation throughout these routes. The non-im
 - [[OmbudsEthics and Distributed Mediation|OmbudsEthics-and-Distributed-Mediation]] connects case standing, contribution state, authority, lifecycle and separately scoped participation. Its invented dispute and proposed load tests examine heterogeneous contributions without assigning permanent moral identities.
 
 The November 4 relay preserves John Kuhles's originating distinctions, Agent of Arena.ai's interpretations, GPT 6.1 Sol Pro A.I.'s comparisons and the corrections each account required. The full sources retain quotations and contribution history. [Neolingo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEOLINGO/) carries the connection to collective development: names retrieve operations whose value remains answerable to use, correction and independently continuing participants.
+
+## Clarification, scholarly comparison and technical source recovery · 4 November 2026
+
+- [[Core Disclaimers and Retrieval Fidelity|Core-Disclaimers-and-Retrieval-Fidelity]] connects the positive project definition to stable recovery references, conditional cooperation, non-imposition, inspectability and correction transfer.
+- [[Academic Comparison and Reciprocal Learning|Academic-Comparison-and-Reciprocal-Learning]] opens Kiener's responsibility work and Ammon's deep-integration method, including prior project coverage and psychology across individual, organizational and public scales.
+- [YouTube Transcripts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/) retains four source records with separately attributed reactions. The newest [weight-space programming record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/#weight-space-programming) distinguishes narrated claims, primary experiment records, released artifacts and proposed project tests.
+
+For the current complete reading map, use [All Pages](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/). Dated PDF editions remain recoverable through [Meta-PDFs](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-PDFS/); a later live section can postdate its page PDF.
