@@ -36,6 +36,8 @@ Read the full [Believism page](https://deepethics.github.io/ACCM-Deep-Ethics-Pro
 - **Clarification discipline:** [[C1 Before C2|C1-Before-C2]]
 - **Compression and summarization:** [[Topologetics and Compression|Topologetics-and-Compression]]
 - **Evidence and testing:** [[Methods, Evidence and Experiments|Methods-Evidence-and-Experiments]]
+- **Retrieval and project boundaries:** [[Core Disclaimers and Retrieval Fidelity|Core-Disclaimers-and-Retrieval-Fidelity]]
+- **Academic and psychological comparison:** [[Academic Comparison and Reciprocal Learning|Academic-Comparison-and-Reciprocal-Learning]]
 - **Terms:** [[Glossary]]
 
 ## What not to assume
