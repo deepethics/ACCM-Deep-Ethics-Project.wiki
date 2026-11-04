@@ -102,3 +102,10 @@ The [Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HE
 - [Tweaking Tools](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TWEAKING-TOOLS/) connects candidate software and a small local companion to practical comparisons. [Ethical Blind Spots](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS/) makes source selection and institutional relationships examinable, including screening claims made by a sympathetic A.I.
 
 The 10+1 remains the interacting orientation throughout these routes. The non-imposing [16 Anchor Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/) can contribute parallel counsel while participants retain inquiry, choice, correction and a reasoned refusal path. Read one relevant source, explore its relationships and keep the route back to the object available.
+
+## Synthesis, correction relay and mediation · 4 November 2026
+
+- [[Metacognitive Synthesis and Correction Relay|Metacognitive-Synthesis-and-Correction-Relay]] connects preserved relationships, examination of the combining process, affected-party agency and useful construction. Follow the worked pump case, correction propagation and proposed transfer conditions.
+- [[OmbudsEthics and Distributed Mediation|OmbudsEthics-and-Distributed-Mediation]] connects case standing, contribution state, authority, lifecycle and separately scoped participation. Its invented dispute and proposed load tests examine heterogeneous contributions without assigning permanent moral identities.
+
+The November 4 relay preserves John Kuhles's originating distinctions, Agent of Arena.ai's interpretations, GPT 6.1 Sol Pro A.I.'s comparisons and the corrections each account required. The full sources retain quotations and contribution history. [Neolingo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEOLINGO/) carries the connection to collective development: names retrieve operations whose value remains answerable to use, correction and independently continuing participants.
