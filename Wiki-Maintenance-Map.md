@@ -60,3 +60,13 @@ The source set includes the current public goals, Expanding vs Flattening, Tweak
 Affected existing objects: Home, Architecture Map, Local AI and DeepEthicalOS, Topologetics and Compression, Provenance/Claim Status/Contribution, Methods/Evidence/Experiments, Process Quality and Reciprocal Scrutiny, Reading Routes, Sources and Recovery Routes, this map and the sidebar. The canonical 10+1 and 27+12 wording, earlier pages and Grokipedia proposal packet remain unchanged.
 
 **Future triggers:** follow a changed goal into its navigation and mission records; follow a source or authorship correction into dependent summaries; distinguish a prototype publication from its proposed field trial; record which relationships become usable after repair; and retain the full-source route when a Wiki explanation reaches its compression floor. Verify publication and preserve the pre-update Wiki before creating a combined project/Wiki backup.
+
+## November 4, 2026 synthesis and mediation refresh
+
+Added **Metacognitive Synthesis and Correction Relay** and **OmbudsEthics and Distributed Mediation**. The Wiki now contains **29 reader-facing pages**, plus sidebar and footer. Their fuller public sources retain quotations, source records, worked specimens and proposed tests.
+
+Affected existing objects: Home, Architecture Map, Intelligence Properties and 1888, Topologetics and Compression, Provenance/Claim Status/Contribution, Governance and Correction, Methods/Evidence/Experiments, Reading Routes, Sources and Recovery Routes, Glossary, this map and the sidebar. Earlier pages, canonical 10+1 and 27+12 wording and the Grokipedia proposal packet are preserved.
+
+The update connects actual correction behavior, prior source coverage, attribution of another A.I.'s praise, hypothetical inquiry mode, ethical use of recovered relationships, separate authority and participation, changed-evidence controls, intake capacity and shared fork dependencies. The title-only inference comparison is a new exploratory proposal from the November 4 commissioning discussion; no independent baseline experiment is reported.
+
+**Maintenance triggers:** follow source changes into these guides; retain attempted/completed action and finding/mandate distinctions; let changed evidence reopen the warranted assessment before choosing a remedy; keep Agent of Arena.ai attribution specific; check whether a correction governs later work. Preserve a pre-update Wiki restore point and include the separate Wiki repository when making a combined project backup.
