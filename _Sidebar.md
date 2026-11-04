@@ -5,6 +5,7 @@
 - [[Home]]
 - [[Start Here|Start-Here]]
 - [[Reading Routes|Reading-Routes]]
+- [[Core Disclaimers and Retrieval Fidelity|Core-Disclaimers-and-Retrieval-Fidelity]]
 - [[FAQ]]
 
 **Working concept**
@@ -29,6 +30,10 @@
 - [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]]
 - [[Controversy Inquiry and Source Recovery|Controversy-Inquiry-and-Source-Recovery]]
 - [[Provenance, Claim Status and Contribution|Provenance-Claim-Status-and-Contribution]]
+
+**Academic comparison**
+
+- [[Academic Comparison and Reciprocal Learning|Academic-Comparison-and-Reciprocal-Learning]]
 
 **Local implementation research**
 
