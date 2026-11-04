@@ -95,3 +95,16 @@ Start with one source and a bounded comparison. Retain the original, actual acce
 ## From a tool or source choice to a useful next move
 
 [Tweaking Tools](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TWEAKING-TOOLS/) connects candidate software and local companions to bounded comparisons. [Ethical Blind Spots](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS/) follows source-selection policy, institutional relationships, sincere participants and the evaluator's own screening claims. Continue through [[Methods, Evidence and Experiments|Methods-Evidence-and-Experiments]] when a comparison has a practical job.
+
+## Synthesis, correction and an unfamiliar next case
+
+1. [[Metacognitive Synthesis and Correction Relay|Metacognitive-Synthesis-and-Correction-Relay]] — distinguish combining, relation preservation, process inspection and ethical examination.
+2. [The worked pump specimen](https://deepethics.github.io/ACCM-Deep-Ethics-Project/METACOGNITIVE-SYNTHESIS/#shared-specimen) — compare sampling, claim status and authority against a frozen object.
+3. [The continued relay](https://deepethics.github.io/ACCM-Deep-Ethics-Project/METACOGNITIVE-SYNTHESIS/#relay-continuation) — follow inquiry mode, attribution, prior coverage, restoration burden and later use.
+4. [[Methods, Evidence and Experiments|Methods-Evidence-and-Experiments]] — choose a bounded transfer comparison with adequate-summary and changed-evidence controls.
+
+## Mediation across different participants
+
+1. [[OmbudsEthics and Distributed Mediation|OmbudsEthics-and-Distributed-Mediation]] — locate the case state and separate standing, contribution, authority, lifecycle and participation.
+2. [OmbudsEthics continuation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OMBUDSETHICS/#heterogeneous-intelligences) — recover the full invented dispute, intake problem, shared packet and proposed load tests.
+3. [[Governance and Correction|Governance-and-Correction]] and [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]] — preserve the decision mandate, competing risks, appeal and next-case correction.
