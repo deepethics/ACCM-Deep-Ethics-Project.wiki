@@ -37,3 +37,13 @@ This is a compact orientation layer. The [public Lexicon](https://deepethics.git
 | **V.C.R.A.S.** | Vindicated Competing Risk Assessment Studies: a proposed longitudinal field following assessments, treatment, later evidence and correction transfer. See [Longitudinal Correction and VCRAS](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Longitudinal-Correction-and-VCRAS). |
 | **Healthy Ambiguity** | Room to understand, freedom to explore and responsibility for the next move, with uncertainty's effects remaining examinable. See [the source page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/). |
 | **TCoAw** | Thinking, Consciousness, Awareness: an inquiry into possibility, temporary focus, awareness and recovery. See [TCoAw](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/). |
+
+## Synthesis and mediation handles
+
+| Term | Compact meaning and recovery route |
+| --- | --- |
+| **Deep Ethical Topological Metacognitive Synthesis** | Combine contributions while preserving consequential relationships and examining the process, authority and consequences of their combination. [Guide](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Metacognitive-Synthesis-and-Correction-Relay). |
+| **Corrigible re-entry** | A proposed handle for returning frame examination to a situation with recovered relationships, usable agency and a proportionate next move; retaining, declining, remaining unresolved and stopping stay available. [Relay guide](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Metacognitive-Synthesis-and-Correction-Relay). |
+| **Standing** | Basis to open, join, challenge or reopen a case; distinct from the contribution's evidentiary state and permission to impose a remedy. [Mediation guide](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/OmbudsEthics-and-Distributed-Mediation). |
+| **Contribution state** | The earned status of a signal, interpretation, finding or bounded decision, with the supporting evidence and transitions preserved. [Mediation guide](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/OmbudsEthics-and-Distributed-Mediation). |
+| **Participation scope** | Separate permission boundaries for intake, evidence access, review, publication, representation and execution. [Mediation guide](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/OmbudsEthics-and-Distributed-Mediation). |
