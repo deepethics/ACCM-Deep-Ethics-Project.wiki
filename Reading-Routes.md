@@ -108,3 +108,20 @@ Start with one source and a bounded comparison. Retain the original, actual acce
 1. [[OmbudsEthics and Distributed Mediation|OmbudsEthics-and-Distributed-Mediation]] — locate the case state and separate standing, contribution, authority, lifecycle and participation.
 2. [OmbudsEthics continuation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OMBUDSETHICS/#heterogeneous-intelligences) — recover the full invented dispute, intake problem, shared packet and proposed load tests.
 3. [[Governance and Correction|Governance-and-Correction]] and [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]] — preserve the decision mandate, competing risks, appeal and next-case correction.
+
+## Search engines, A.I. summaries and a recoverable definition
+
+1. [[Core Disclaimers and Retrieval Fidelity|Core-Disclaimers-and-Retrieval-Fidelity]] — recover the governing relationships behind a compact account.
+2. [Core Disclaimers retrieval examples](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE-DISCLAIMERS/#retrieval-examples) — distinguish the counterexample from its repair.
+3. [Before Summarizing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BEFORE-SUMMARIZING/) and [Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) — follow a representation through discovery, framing and later correction.
+
+## Academia and psychology in both directions
+
+1. [[Academic Comparison and Reciprocal Learning|Academic-Comparison-and-Reciprocal-Learning]] — identify the scholarly object and what each approach contributes.
+2. [Academia's Ammon comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACADEMIA/#ammon-deep-integration) — follow a door-access design through practices, assumptions and engineering decisions.
+3. [Prior coverage](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACADEMIA/#ammon-seven-revisited) and [psychological bridge](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACADEMIA/#ammon-psychological-bridge) — preserve distinct contributions and inspect individual-to-public handoffs.
+4. [[Methods, Evidence and Experiments|Methods-Evidence-and-Experiments]] — choose a proposed comparison, its controls and the evidence needed to run it.
+
+## From a technical narration to its actual experiment
+
+Use [YouTube Transcripts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/) for four source records: corporate governance, learning to judge, reported A.I. objections and compaction behavior, and weight-space programming. Each record keeps the supplied transcript separate from the project reaction and source-check status. The [newest record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/#weight-space-programming) connects parameter repair, feedback, resource costs and correction handoffs to practical comparison conditions.
