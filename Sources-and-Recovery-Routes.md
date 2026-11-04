@@ -47,7 +47,7 @@ GitHub stores this Wiki in a separate Git repository: `https://github.com/deepet
 | Need | Fuller source |
 | --- | --- |
 | Detailed goals and ten operational doors | [44 Project Goals public draft](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/) |
-| Dynamic coordination and selection history | [[Goals, Coordination and Selection|Goals-Coordination-and-Selection]] and its linked public draft |
+| Dynamic coordination and selection history | [Goals, Coordination and Selection](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Goals-Coordination-and-Selection) and its linked public draft |
 | Lived calibration, omissions and restored context | [Expanding vs Flattening](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPANDING-VS-FLATTENING/) |
 | A playable example with corrected captions and attribution | [Same states on Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#same-states-mathematical-menagerie) |
 | Software candidates and small local companion | [Tweaking Tools](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TWEAKING-TOOLS/) |
@@ -57,3 +57,18 @@ GitHub stores this Wiki in a separate Git repository: `https://github.com/deepet
 The working files supplied for this refresh include an extended Cold-Start Extraction Pack and the 44-goals/ten-operational-goals/team compilation. They are mixed-status recovery material: dated core, later developments, originating comments, attributed model responses and corrections. Use the public sources above for current wording; preserve the date and contribution layer when drawing on an older passage.
 
 The live HTML, its included source files and the dated PDF can represent different edition states. Follow the page's displayed PDF snapshot date and source history when a later section is absent from that snapshot.
+
+## November 4 synthesis and mediation sources
+
+| Need | Fuller source |
+| --- | --- |
+| Synthesis, relational preservation, process inspection and practical tools | [Metacognitive Synthesis](https://deepethics.github.io/ACCM-Deep-Ethics-Project/METACOGNITIVE-SYNTHESIS/) |
+| Inquiry mode, praise attribution, existing answers and correction continuity | [Continued relay](https://deepethics.github.io/ACCM-Deep-Ethics-Project/METACOGNITIVE-SYNTHESIS/#relay-continuation) |
+| Case architecture and heterogeneous participants | [OmbudsEthics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OMBUDSETHICS/#heterogeneous-intelligences) |
+| Functional, relational, institutional and phenomenological distinctions | [Neural Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEURAL-ETHICS/) |
+| Naming, collective development and independent continuation | [Neolingo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEOLINGO/) |
+| Parameter correction, material thresholds and steering authority | [Plot Twist](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PLOT-TWIST/) |
+
+The [November 4 main-repository snapshot](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/da2c0b6748d5c1a8b2875d73a70f0552a1196e0a) preserves the source state used for this orientation refresh, including the three Metacognitive Synthesis and OmbudsEthics provenance records. The live pages can develop afterward.
+
+The [PDF archive record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-PDFS/) currently describes 165 dated editions and 2,572 pages, checked 4 November 2026. A stable complete-PDF ZIP retrieves the collection; each PDF retains its own edition date. Whole-archive ingestion is a possible research condition when supported by a system's retrieval, extraction and usable context. Actual source coverage and effective use require observation. The archive is also distinct from a full repository-and-Wiki backup with Git history.
