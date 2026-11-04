@@ -84,3 +84,9 @@ The fifth-agent role has changing, user-directed purpose rather than a frozen to
 ## Expansion as an observable contribution
 
 [[Expansion, Dialogue and Play|Expansion-Dialogue-and-Play]] follows what becomes newly distinguishable, investigable or possible while the source remains recoverable. Useful generation belongs alongside error repair. A correction can reopen a relationship; the next contribution can develop it. This adds a positive discovery route to the architecture while keeping the difference between a local interaction, a proposed comparison and later transfer visible.
+
+## Synthesis and contested action
+
+[[Metacognitive Synthesis and Correction Relay|Metacognitive-Synthesis-and-Correction-Relay]] connects construction with examination of the process doing the constructing. The resulting object can retain a useful disagreement, recover a missing dependency, produce a testable proposal or enable a proportionate next move. Restored relationships remain answerable to purpose, consent, dignity and consequences.
+
+[[OmbudsEthics and Distributed Mediation|OmbudsEthics-and-Distributed-Mediation]] follows a consequential disagreement through standing, contribution state, authority, lifecycle and participation scope. An evidence finding can support a recommendation while permission to execute remains separate. The two guides interlock: synthesis makes the dispute more recoverable; mediation examines what may follow and who can decide.
