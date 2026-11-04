@@ -23,6 +23,7 @@
 - [[Believism and Value–Usefulness|Believism-and-Value-Usefulness]]
 - [[Topologetics and Compression|Topologetics-and-Compression]]
 - [[Expansion, Dialogue and Play|Expansion-Dialogue-and-Play]]
+- [[Metacognitive Synthesis and Correction Relay|Metacognitive-Synthesis-and-Correction-Relay]]
 - [[Methods, Evidence and Experiments|Methods-Evidence-and-Experiments]]
 - [[Process Quality and Reciprocal Scrutiny|Process-Quality-and-Reciprocal-Scrutiny]]
 - [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]]
@@ -36,6 +37,7 @@
 **Stewardship and use**
 
 - [[Governance and Correction|Governance-and-Correction]]
+- [[OmbudsEthics and Distributed Mediation|OmbudsEthics-and-Distributed-Mediation]]
 - [[Contributing and Corrections|Contributing-and-Corrections]]
 - [[Sources and Recovery Routes|Sources-and-Recovery-Routes]]
 - [[Wiki Maintenance Map|Wiki-Maintenance-Map]]
