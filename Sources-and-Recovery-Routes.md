@@ -71,4 +71,16 @@ The live HTML, its included source files and the dated PDF can represent differe
 
 The [November 4 main-repository snapshot](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/da2c0b6748d5c1a8b2875d73a70f0552a1196e0a) preserves the source state used for this orientation refresh, including the three Metacognitive Synthesis and OmbudsEthics provenance records. The live pages can develop afterward.
 
-The [PDF archive record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-PDFS/) currently describes 165 dated editions and 2,572 pages, checked 4 November 2026. A stable complete-PDF ZIP retrieves the collection; each PDF retains its own edition date. Whole-archive ingestion is a possible research condition when supported by a system's retrieval, extraction and usable context. Actual source coverage and effective use require observation. The archive is also distinct from a full repository-and-Wiki backup with Git history.
+The [PDF archive record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-PDFS/) describes **166 dated editions and 2,591 pages**, checked against the public archive record on 4 November 2026 after Core Disclaimers was added. A stable complete-PDF ZIP retrieves the collection; each PDF retains its own edition date. Whole-archive ingestion is a possible research condition when supported by a system's retrieval, extraction and usable context. Actual source coverage and effective use require observation. The archive is also distinct from a full repository-and-Wiki backup with Git history.
+
+## Later November 4 clarification and comparison sources
+
+| Need | Current developed source |
+| --- | --- |
+| Stable definition and recoverable boundaries | [Core Disclaimers](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE-DISCLAIMERS/) |
+| Academic responsibility and deep-integration comparisons | [Academia](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACADEMIA/) |
+| Prior coverage, assumptions and psychology | [Academia continuation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACADEMIA/#ammon-seven-revisited) |
+| Four transcripts, separate reactions and technical source checks | [YouTube Transcripts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/) |
+| Current task-oriented reading map | [All Pages](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/) |
+
+The [1049436 main-repository snapshot](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/10494365db61db87ff8fac9c03e3f19997680553) preserves the developed source state consulted for this continuation. The earlier da2c0b6 snapshot above remains the restore point for the earlier orientation pass. Source history preserves which additions a dated edition can contain.
