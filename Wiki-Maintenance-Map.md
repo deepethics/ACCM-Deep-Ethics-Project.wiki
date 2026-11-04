@@ -70,3 +70,11 @@ Affected existing objects: Home, Architecture Map, Intelligence Properties and 1
 The update connects actual correction behavior, prior source coverage, attribution of another A.I.'s praise, hypothetical inquiry mode, ethical use of recovered relationships, separate authority and participation, changed-evidence controls, intake capacity and shared fork dependencies. The title-only inference comparison is a new exploratory proposal from the November 4 commissioning discussion; no independent baseline experiment is reported.
 
 **Maintenance triggers:** follow source changes into these guides; retain attempted/completed action and finding/mandate distinctions; let changed evidence reopen the warranted assessment before choosing a remedy; keep Agent of Arena.ai attribution specific; check whether a correction governs later work. Preserve a pre-update Wiki restore point and include the separate Wiki repository when making a combined project backup.
+
+## Later November 4 clarification and comparison refresh
+
+Added **Core Disclaimers and Retrieval Fidelity** and **Academic Comparison and Reciprocal Learning**. The Wiki now contains **31 reader-facing pages**, plus sidebar and footer. Home, Start Here, Reading Routes, Methods/Evidence/Experiments and Sources/Recovery Routes connect these additions and the fourth transcript record. The archive reference now identifies 166 PDF editions and 2,591 pages at this check; these are dated archive counts, separate from the number of Wiki or website pages.
+
+The source baseline is main-repository commit `10494365db61db87ff8fac9c03e3f19997680553`. Preserve list authorship, partial prior coverage, scholar-specific methods and the bounded psychological source review. Follow primary technical records rather than merging narrated runs, feedback conditions or costs. All proposed comparisons retain their execution status. Future source corrections should propagate into the affected orientation and catalogue entry.
+
+The All Pages refresh preserves the seven clusters and the separate 01–52 goal-route mechanism while adding current task routes and source-format guidance. The complete backup follows the final main and separate Wiki heads, with readable snapshots, reachable histories, checksums and restoration checks. Earlier maintenance entries remain dated records.
