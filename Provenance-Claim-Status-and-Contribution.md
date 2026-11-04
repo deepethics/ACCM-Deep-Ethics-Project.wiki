@@ -57,3 +57,13 @@ Read: [Provenance](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROVENA
 [Same states](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#same-states-contributors) supplies a concrete authorship repair. Commissioning, directing, relaying model contributions, writing mathematics, implementing files and packaging an app remain identifiable activities. John identified Grok 4.7 Expert Build as the main assisting A.I., with Google A.I.; the source separately records GPT 6.1 Sol Pro A.I.'s contributions and leaves individual file authorship unspecified.
 
 A correction should reach the dependent caption, credit, recommendation or synthesis while its earlier footprint remains recoverable. Repeated model agreement around a shared phrase can be mediated convergence; inspect the source route before counting it as independent confirmation.
+
+## Contribution, reception and repair in the November 4 relay
+
+The [Metacognitive Synthesis continuation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/METACOGNITIVE-SYNTHESIS/#relay-continuation) preserves an attribution boundary: another A.I.'s praise belongs to that speaker. Receiving or relaying it does not itself establish adoption by its subject. An explicit later endorsement, correction or rejection is a separate event. Repair the actual overstatement and preserve the useful contribution.
+
+Keep inquiry mode attached too: assertion, hypothetical, metaphor, joke and question can require different responses. A supplied imaginative scenario can expose an authority relationship while its premise remains hypothetical. Visible redirection can be documented; internal motives or training causes require their own evidence.
+
+For archival recurrence, identify original exchanges and copied spans. Several highlight files containing the same paragraph supply multiple archive locations, not automatically multiple independent events. Source-level absence, an omitted account, retrieval failure, extraction failure and inaccessible evidence select different recovery operations.
+
+Use **Agent of Arena.ai** for that participant in new editorial attribution. Keep model/version and service distinctions where supplied, and preserve exact historical quoted wording. The named contributions, local errors and surviving repairs belong within the development history.
