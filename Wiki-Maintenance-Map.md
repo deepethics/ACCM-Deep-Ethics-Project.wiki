@@ -78,3 +78,13 @@ Added **Core Disclaimers and Retrieval Fidelity** and **Academic Comparison and 
 The source baseline is main-repository commit `10494365db61db87ff8fac9c03e3f19997680553`. Preserve list authorship, partial prior coverage, scholar-specific methods and the bounded psychological source review. Follow primary technical records rather than merging narrated runs, feedback conditions or costs. All proposed comparisons retain their execution status. Future source corrections should propagate into the affected orientation and catalogue entry.
 
 The All Pages refresh preserves the seven clusters and the separate 01–52 goal-route mechanism while adding current task routes and source-format guidance. The complete backup follows the final main and separate Wiki heads, with readable snapshots, reachable histories, checksums and restoration checks. Earlier maintenance entries remain dated records.
+
+## November 12, 2026 contribution, language and decision-rights refresh
+
+Added **Constructive Inquiry and Value Trajectory**, **Language, Categories and Tidy Trap**, and **Due Process and Decision Rights**. The Wiki now contains **34 reader-facing pages**, plus sidebar and footer. Home places the new routes near the opening while retaining the dated development record.
+
+Updated Reading Routes, Sources and Recovery Routes, Provenance/Claim Status/Contribution, Local AI and DeepEthicalOS, Governance and Correction, Methods/Evidence/Experiments, this map and the sidebar. The source baseline is main commit `d8f574b2c5abbc524da1bbd35d91c238b3a5d089`. The earlier Wiki restore point is `52b351208ab9714c5a6d1e8d8f8ea7f4c6a96378`.
+
+The refresh connects the five developed pages, complete context readers, the fifth transcript and the two navigation artifacts. It preserves the canonical 10+1 and 27+12 pages, the Grokipedia proposal packet, earlier dated source counts and distinct contributor labels. Working retrieval handles retain their status; model identity conflicts remain unresolved where the source leaves them unresolved. Proposed comparisons remain proposed.
+
+**Maintenance triggers:** carry a changed source into the affected compact explanation; distinguish invitation from requirement, adoption of a correction from authorship, a control failure from a broad forecast, and a navigation artifact from an implemented local intelligence system. Preserve a real no-change finding. Verify prepared wording against a fresh Wiki fetch and include both repositories and the pre-update Wiki in a combined backup.
