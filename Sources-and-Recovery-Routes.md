@@ -84,3 +84,18 @@ The [PDF archive record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/M
 | Current task-oriented reading map | [All Pages](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/) |
 
 The [1049436 main-repository snapshot](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/10494365db61db87ff8fac9c03e3f19997680553) preserves the developed source state consulted for this continuation. The earlier da2c0b6 snapshot above remains the restore point for the earlier orientation pass. Source history preserves which additions a dated edition can contain.
+
+## Current source recovery · 12 November 2026
+
+| Need | Developed source |
+| --- | --- |
+| Constructive cooperation and existing capacity | [Constructivism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM/) |
+| Qualifier function, sequence and candidate working prompt | [Tidy Trap](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TIDY-TRAP/) |
+| Category effects and matched cold comparisons | [Categorizing Issues](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CATEGORIZING-ISSUES/) |
+| Value, options, restoration burden and independent continuation | [Value Trajectory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/) |
+| Original context and separately attributed responses | [Ten distinct complete context texts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/#uploaded-context-text-files) |
+| Decision rights, remedy and continuity of appeal | [Due Process for Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/) |
+| Fifth transcript and competing A.I. risks | [The Diary Of A CEO discussion](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/#diary-ai-risk-transcript) |
+| Phone-friendly browsing | [Mobile navigator](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MOBILE/) and [Field Navigator comparison preview](https://deepethics.github.io/ACCM-Deep-Ethics-Project/navigator/) |
+
+The [source snapshot for this refresh](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/d8f574b2c5abbc524da1bbd35d91c238b3a5d089) preserves the consulted published versions. Earlier counts and source references above remain dated history. The current collection at this snapshot contains **171 PDF editions**; consult [Meta-PDFs](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-PDFS/) for each edition's date. Value Trajectory's 33-page PDF includes the page and its context directory; the linked complete context documents remain separate files.
