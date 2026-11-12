@@ -8,6 +8,12 @@
 - [[Core Disclaimers and Retrieval Fidelity|Core-Disclaimers-and-Retrieval-Fidelity]]
 - [[FAQ]]
 
+**Current developments**
+
+- [[Constructive Inquiry and Value Trajectory|Constructive-Inquiry-and-Value-Trajectory]]
+- [[Language, Categories and Tidy Trap|Language-Categories-and-Tidy-Trap]]
+- [[Due Process and Decision Rights|Due-Process-and-Decision-Rights]]
+
 **Working concept**
 
 - [[Deep Ethics as a Working Concept|Deep-Ethics-as-a-Working-Concept]]
