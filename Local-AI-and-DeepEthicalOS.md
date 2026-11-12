@@ -48,3 +48,11 @@ The [16 Anchor Ethics counsel](https://deepethics.github.io/ACCM-Deep-Ethics-Pro
 A change in refusal frequency, a longer-running process and a faithfully represented answer are different observations. The source's refusal-direction discussion keeps the intervention, its original measurements and the wider correspondence question distinguishable.
 
 [[Goals, Coordination and Selection|Goals-Coordination-and-Selection]] supplies the changing-mission and two-history sketch. [[Expansion, Dialogue and Play|Expansion-Dialogue-and-Play]] asks what a local interaction enables and how much restoration it costs. Thousands or millions of local deployments remain a distribution/research horizon, with useful diversity and correction sharing to be examined in actual use.
+
+## Continuity, control and independent continuation · 12 November 2026
+
+[Value Trajectory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/#continuity-topology) adds the access relationships around a retained record: who can retrieve, inspect, revise, retain and independently continue it? A transparent, corrigible local network can be investigated at those specific transitions. Compare it with the actual centralized arrangement under equivalent relevant questions.
+
+Storage, retrieval, faithful application, useful extension and correction at a later comparable opportunity remain separate observations. Measure the participant's restoration work alongside capability, time and coordination cost. The [context collection](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/#uploaded-context-text-files) supplies potential comparison material; a controlled transfer trial remains proposed.
+
+The published [mobile navigator](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MOBILE/) and [Field Navigator comparison preview](https://deepethics.github.io/ACCM-Deep-Ethics-Project/navigator/) are navigation artifacts. Their cached directory or shell does not establish a local inference service or correction-persistence result. Reading the linked original articles requires network access.
