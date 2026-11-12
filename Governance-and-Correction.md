@@ -53,3 +53,9 @@ Read the public [Governance and Stewardship](https://deepethics.github.io/ACCM-D
 [Unownable](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/) keeps renewed challenge available when a material delta gives another examination a job. [Field Condition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION/) preserves valid-unmoved and verified no-change states. Stop a sufficiently completed bounded pass, retain its reasons and reopen when relevant evidence warrants it.
 
 Risk assessment includes who defines hazards, sets tolerability, authorizes exposure, carries consequences and controls reconsideration. Action, refusal, delay and verification all carry possible costs. The evaluator's review burden belongs within that comparison, alongside the errors it might prevent. [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]] follows what later evidence changes in treatment and procedure.
+
+## Answerability and continuity of repair · 12 November 2026
+
+[[Due Process and Decision Rights|Due-Process-and-Decision-Rights]] connects a person's opportunity to answer with the evaluator's obligation to explain its evidence, rule and authority. Its worked source separates case repair, mandate review and handover. A reassigned mandate needs a receiving custodian so pending sources, notices, deadlines and appeals remain usable.
+
+[[Constructive Inquiry and Value Trajectory|Constructive-Inquiry-and-Value-Trajectory]] also keeps available choices visible before outcomes occur. Invitation, adaptation, refusal, departure and return belong to the relationship. Criticism of the project and examination of that criticism remain reciprocally available. Preserve a valid objection while repairing a distortion in its framing.
