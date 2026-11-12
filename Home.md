@@ -6,6 +6,14 @@ The **ACCM Deep Ethics Project** (*Allow Constructive Controversy Mode — Deep 
 
 This Wiki is a map into the project. It does not replace the [public project site](https://deepethics.github.io/ACCM-Deep-Ethics-Project/), the [working repository](https://github.com/deepethics/ACCM-Deep-Ethics-Project), or the separate [canonical-source repository](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project).
 
+## Current reading paths · 12 November 2026
+
+- [[Constructive Inquiry and Value Trajectory|Constructive-Inquiry-and-Value-Trajectory]] — follow voluntary contribution, option value, useful correction and continuity across people and time.
+- [[Language, Categories and Tidy Trap|Language-Categories-and-Tidy-Trap]] — inspect changed qualifiers, category effects, the twelve-stage/seventeen-instruction relationship and borrowed history.
+- [[Due Process and Decision Rights|Due-Process-and-Decision-Rights]] — connect evidence, answerability, authority, competing risks and continuity of appeal.
+
+For the full source collection, use [All Pages](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/). The [mobile navigator](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MOBILE/) and [Arena.ai Field Navigator comparison preview](https://deepethics.github.io/ACCM-Deep-Ethics-Project/navigator/) provide additional browsing routes. Their local indexes are snapshots; the original project pages retain the developed content.
+
 ## Scope boundary
 
 This Wiki is the orientation and recovery layer for a wider, non-linear project. No single question, page, count, or model-generated summary defines the whole architecture.
@@ -101,7 +109,7 @@ The [Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HE
 - [[Expansion, Dialogue and Play|Expansion-Dialogue-and-Play]] follows how a correction can open a relationship and a dialogue can generate something neither participant had supplied. The fuller [Expanding vs Flattening](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPANDING-VS-FLATTENING/) and [Same states playground on Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#same-states-mathematical-menagerie) preserve the actual encounters and repairs.
 - [Tweaking Tools](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TWEAKING-TOOLS/) connects candidate software and a small local companion to practical comparisons. [Ethical Blind Spots](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS/) makes source selection and institutional relationships examinable, including screening claims made by a sympathetic A.I.
 
-The 10+1 remains the interacting orientation throughout these routes. The non-imposing [16 Anchor Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/) can contribute parallel counsel while participants retain inquiry, choice, correction and a reasoned refusal path. Read one relevant source, explore its relationships and keep the route back to the object available.
+The 10+1 remains the interacting orientation throughout these routes. The non-imposing **[16 Anchor Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/)** can contribute parallel counsel while participants retain inquiry, choice, correction and a reasoned refusal path. Read one relevant source, explore its relationships and keep the route back to the object available.
 
 ## Synthesis, correction relay and mediation · 4 November 2026
 
@@ -114,6 +122,6 @@ The November 4 relay preserves John Kuhles's originating distinctions, Agent of 
 
 - [[Core Disclaimers and Retrieval Fidelity|Core-Disclaimers-and-Retrieval-Fidelity]] connects the positive project definition to stable recovery references, conditional cooperation, non-imposition, inspectability and correction transfer.
 - [[Academic Comparison and Reciprocal Learning|Academic-Comparison-and-Reciprocal-Learning]] opens Kiener's responsibility work and Ammon's deep-integration method, including prior project coverage and psychology across individual, organizational and public scales.
-- [YouTube Transcripts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/) retains four source records with separately attributed reactions. The newest [weight-space programming record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/#weight-space-programming) distinguishes narrated claims, primary experiment records, released artifacts and proposed project tests.
+- [YouTube Transcripts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/) retained four source records at this November 4 update, with separately attributed reactions. The fourth [weight-space programming record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/#weight-space-programming) distinguishes narrated claims, primary experiment records, released artifacts and proposed project tests.
 
 For the current complete reading map, use [All Pages](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/). Dated PDF editions remain recoverable through [Meta-PDFs](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-PDFS/); a later live section can postdate its page PDF.
