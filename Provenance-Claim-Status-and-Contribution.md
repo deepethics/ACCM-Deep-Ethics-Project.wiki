@@ -67,3 +67,11 @@ Keep inquiry mode attached too: assertion, hypothetical, metaphor, joke and ques
 For archival recurrence, identify original exchanges and copied spans. Several highlight files containing the same paragraph supply multiple archive locations, not automatically multiple independent events. Source-level absence, an omitted account, retrieval failure, extraction failure and inaccessible evidence select different recovery operations.
 
 Use **Agent of Arena.ai** for that participant in new editorial attribution. Keep model/version and service distinctions where supplied, and preserve exact historical quoted wording. The named contributions, local errors and surviving repairs belong within the development history.
+
+## Borrowed history and mixed contributions · 12 November 2026
+
+[Value Trajectory's relay](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/#borrowed-history) preserves a correction that travelled while its speaker changed. A participant can apply an earlier repair without acquiring authorship of the original action. Keep the original move, diagnosis, repair, later comparable use and new synthesis distinguishable.
+
+The supplied model label, a first-person identity claim and a proposed textual match can conflict. Preserve that conflict while its origin remains unresolved. Familiar wording alone cannot authenticate a model or justify silently relabelling the archive. A faithful reference to the exchange can also return a scoped valid null.
+
+The same relay retains useful criticisms alongside framing errors. A contribution can improve one relationship and damage another. [[Constructive Inquiry and Value Trajectory|Constructive-Inquiry-and-Value-Trajectory]] follows correspondence, provenance, claim status, agency, restoration burden and generative value as independently observable dimensions.
