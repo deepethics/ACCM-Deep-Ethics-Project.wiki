@@ -124,4 +124,18 @@ Start with one source and a bounded comparison. Retain the original, actual acce
 
 ## From a technical narration to its actual experiment
 
-Use [YouTube Transcripts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/) for four source records: corporate governance, learning to judge, reported A.I. objections and compaction behavior, and weight-space programming. Each record keeps the supplied transcript separate from the project reaction and source-check status. The [newest record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/#weight-space-programming) connects parameter repair, feedback, resource costs and correction handoffs to practical comparison conditions.
+Use [YouTube Transcripts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/) for source records covering corporate governance, learning to judge, reported A.I. objections and compaction behavior, weight-space programming, and the fifth record on competing A.I. risks. Each record keeps the supplied transcript separate from the project reaction and source-check status. The [weight-space programming record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/#weight-space-programming) connects parameter repair, feedback, resource costs and correction handoffs to practical comparison conditions.
+
+## Contribution, language and usable correction · 12 November 2026
+
+1. [[Constructive Inquiry and Value Trajectory|Constructive-Inquiry-and-Value-Trajectory]] — recover existing capacity and compare what a contribution enables, for whom.
+2. [[Language, Categories and Tidy Trap|Language-Categories-and-Tidy-Trap]] — follow qualifiers, labels, attribution and the participant's choices through a transformation.
+3. [Complete context directory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/#uploaded-context-text-files) — read the source that matters to the present object, with its contribution layers intact.
+4. [Portable comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/#portable-comparison) — proposed source-to-summary and next-action checks, including faithful no-change cases.
+
+## Consequential decisions and continued appeal
+
+1. [[Due Process and Decision Rights|Due-Process-and-Decision-Rights]] — locate the finding, process, proposed remedy and actual mandate.
+2. [Competing A.I. risks](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/#ai-risk-decision-rights) and [the fifth transcript](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/#diary-ai-risk-transcript) — distinguish speakers, thresholds, exposure and correction timing.
+3. [Case, mandate and handover](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/#case-mandate-handover) — follow a pending appeal when the operator changes.
+4. [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]] — inspect later evidence and the next comparable decision.
