@@ -6,8 +6,9 @@ The **ACCM Deep Ethics Project** (*Allow Constructive Controversy Mode — Deep 
 
 This Wiki is a map into the project. It does not replace the [public project site](https://deepethics.github.io/ACCM-Deep-Ethics-Project/), the [working repository](https://github.com/deepethics/ACCM-Deep-Ethics-Project), or the separate [canonical-source repository](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project).
 
-## Current reading paths · 12 November 2026
+## Current reading paths · 14 November 2026
 
+- [[Correction That Travels|Correction-That-Travels]] — trace what a correction repairs, where it travels, and whether it governs the next comparable case.
 - [[Constructive Inquiry and Value Trajectory|Constructive-Inquiry-and-Value-Trajectory]] — follow voluntary contribution, option value, useful correction and continuity across people and time.
 - [[Language, Categories and Tidy Trap|Language-Categories-and-Tidy-Trap]] — inspect changed qualifiers, category effects, the twelve-stage/seventeen-instruction relationship and borrowed history.
 - [[Due Process and Decision Rights|Due-Process-and-Decision-Rights]] — connect evidence, answerability, authority, competing risks and continuity of appeal.
