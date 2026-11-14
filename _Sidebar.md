@@ -10,6 +10,7 @@
 
 **Current developments**
 
+- [[Correction That Travels|Correction-That-Travels]]
 - [[Constructive Inquiry and Value Trajectory|Constructive-Inquiry-and-Value-Trajectory]]
 - [[Language, Categories and Tidy Trap|Language-Categories-and-Tidy-Trap]]
 - [[Due Process and Decision Rights|Due-Process-and-Decision-Rights]]
