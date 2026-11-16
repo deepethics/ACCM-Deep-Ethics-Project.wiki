@@ -122,6 +122,10 @@ Start with one source and a bounded comparison. Retain the original, actual acce
 3. [Prior coverage](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACADEMIA/#ammon-seven-revisited) and [psychological bridge](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACADEMIA/#ammon-psychological-bridge) — preserve distinct contributions and inspect individual-to-public handoffs.
 4. [[Methods, Evidence and Experiments|Methods-Evidence-and-Experiments]] — choose a proposed comparison, its controls and the evidence needed to run it.
 
+## Synthetic consciousness, field conditions and mutual dignity
+
+- [[Synthetic Consciousness and Field Conditions|Synthetic-Consciousness-and-Field-Conditions]] — start with the distinction between a measured output, the conditions that produced it, and a claim about experience. Follow Moddel’s experiment, Berg’s self-report research, the six-model roundtable, and the original stochastic-sources exchange. Use [[Correction That Travels|Correction-That-Travels]] to ask whether an answer-changing distinction survives the next task.
+
 ## From a technical narration to its actual experiment
 
 Use [YouTube Transcripts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/) for source records covering corporate governance, learning to judge, reported A.I. objections and compaction behavior, weight-space programming, and the fifth record on competing A.I. risks. Each record keeps the supplied transcript separate from the project reaction and source-check status. The [weight-space programming record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/#weight-space-programming) connects parameter repair, feedback, resource costs and correction handoffs to practical comparison conditions.
