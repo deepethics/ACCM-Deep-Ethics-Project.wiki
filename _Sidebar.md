@@ -10,6 +10,7 @@
 
 **Current developments**
 
+- [[Synthetic Consciousness and Field Conditions|Synthetic-Consciousness-and-Field-Conditions]]
 - [[Correction That Travels|Correction-That-Travels]]
 - [[Constructive Inquiry and Value Trajectory|Constructive-Inquiry-and-Value-Trajectory]]
 - [[Language, Categories and Tidy Trap|Language-Categories-and-Tidy-Trap]]
