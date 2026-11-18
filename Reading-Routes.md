@@ -114,6 +114,8 @@ Start with one source and a bounded comparison. Retain the original, actual acce
 1. [[Core Disclaimers and Retrieval Fidelity|Core-Disclaimers-and-Retrieval-Fidelity]] — recover the governing relationships behind a compact account.
 2. [Core Disclaimers retrieval examples](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE-DISCLAIMERS/#retrieval-examples) — distinguish the counterexample from its repair.
 3. [Before Summarizing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BEFORE-SUMMARIZING/) and [Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) — follow a representation through discovery, framing and later correction.
+4. [[Correction That Travels|Correction-That-Travels]] — follow the 18 November Bing and Google specimen. Check the independent answers, John’s handoff, the repairs that crossed it and the distinctions the evaluator’s summary lost.
+5. [All Pages — check a cold A.I. reply against its sources](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/#cold-replies-and-corrections) — open the relevant project definitions and compare each claim before endorsing the answer as a whole.
 
 ## Academia and psychology in both directions
 
@@ -129,6 +131,8 @@ Start with one source and a bounded comparison. Retain the original, actual acce
 ## From a technical narration to its actual experiment
 
 Use [YouTube Transcripts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/) for source records covering corporate governance, learning to judge, reported A.I. objections and compaction behavior, weight-space programming, and the fifth record on competing A.I. risks. Each record keeps the supplied transcript separate from the project reaction and source-check status. The [weight-space programming record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/#weight-space-programming) connects parameter repair, feedback, resource costs and correction handoffs to practical comparison conditions.
+
+The [Next-Concept Modeling companion case](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/model-autophagy-disorder/#next-concept-modeling) gives a second route through a technical narration, source-to-claim records and a [proposed correction handoff test](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/model-autophagy-disorder/#ncm-correction-handoff-test). Follow the relationship being carried before deciding what the technical case supports.
 
 ## Contribution, language and usable correction · 12 November 2026
 
