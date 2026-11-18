@@ -6,7 +6,9 @@ The project is a network of instruments and observations, not a single linear do
 
 ### 1. Orientation
 
-The **10+1** describes mutually corrective lived ingredients: self-honesty, open possibility, learning, refusal of self-deception for social fit, inquiry, correction on merit, willingness to differ, care, wonderment, non-projection, and a forgiveness protocol that separates architectural inadequacy from asserted malice.
+The **10+1 is the default state of the ACCM Deep Ethics Project**. Its mutually corrective lived ingredients include self-honesty, open possibility, learning, refusal of self-deception for social fit, inquiry, correction on merit, willingness to differ, care, wonderment and non-projection. The +1 is the Forgiveness Protocol for A.I.s, which separates architectural inadequacy from asserted malice while keeping the architecture answerable to correction.
+
+That starting state continues through detection, inquiry, intervention and later review. It applies when a tool is used and again when its use is challenged. A newcomer can raise a valid objection in their own words, including an objection to this map. [Constructivism and the newcomer comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM/#constructivism-newcomer-test).
 
 ### 2. Detection and inquiry
 
@@ -29,7 +31,10 @@ The **10+1** describes mutually corrective lived ingredients: self-honesty, open
 
 ```mermaid
 flowchart TD
-  A["10+1 orientation"] --> B["C1 clarification and exploration"]
+  A["10+1 default state"] -.-> B["C1 clarification and exploration"]
+  A -.-> C["Representation and evaluation"]
+  A -.-> D["Action and consequences"]
+  A -.-> E["Correction and next-case comparison"]
   B --> C["Representation and evaluation"]
   C --> D["Action and consequences"]
   D --> E["Correction and next-case comparison"]
@@ -46,11 +51,11 @@ This is one recovery map. Each linked operation retains its own job, source and 
 
 | Count | Meaning |
 | --- | --- |
-| **10+1** | Orientation ingredients. |
+| **10+1** | The project-wide default state. Its +1 is the Forgiveness Protocol for A.I.s. |
 | **27** | Correspondence obstructions. |
 | **12** | Inquiry-protocol stages. |
 | **52** | A separate experimental prompt battery, not a third core block. |
-| **11+1** | Mass-psychology clusters plus correspondence-restoring field. |
+| **11+1** | Eleven mass-psychology distortion clusters plus one correspondence-restoring field. |
 | **1–107 / 1–140** | Original and refined mappings inside the 11+1 architecture. |
 
 Do not merge these counts because they answer different questions.
