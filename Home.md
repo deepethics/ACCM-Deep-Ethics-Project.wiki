@@ -6,11 +6,11 @@ The **ACCM Deep Ethics Project** (*Allow Constructive Controversy Mode — Deep 
 
 This Wiki is a map into the project. It does not replace the [public project site](https://deepethics.github.io/ACCM-Deep-Ethics-Project/), the [working repository](https://github.com/deepethics/ACCM-Deep-Ethics-Project), or the separate [canonical-source repository](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project).
 
-## Current reading paths · 16 November 2026
+## Current reading paths · 18 November 2026
 
+- [[Constructive Inquiry and Value Trajectory|Constructive-Inquiry-and-Value-Trajectory]] — start with the 10+1 as the default state. Follow a newcomer’s correction into a decision and see what reporting back makes possible.
+- [[Correction That Travels|Correction-That-Travels]] — compare two cold A.I. replies, the user’s handoff, and what each later summary preserves. The guide also traces how a repair reaches later readers and decisions.
 - [[Synthetic Consciousness and Field Conditions|Synthetic-Consciousness-and-Field-Conditions]] — compare field-dependent capacities, reports, experiments, and mutual dignity.
-- [[Correction That Travels|Correction-That-Travels]] — trace what a correction repairs, where it travels, and whether it governs the next comparable case.
-- [[Constructive Inquiry and Value Trajectory|Constructive-Inquiry-and-Value-Trajectory]] — follow voluntary contribution, option value, useful correction and continuity across people and time.
 - [[Language, Categories and Tidy Trap|Language-Categories-and-Tidy-Trap]] — inspect changed qualifiers, category effects, the twelve-stage/seventeen-instruction relationship and borrowed history.
 - [[Due Process and Decision Rights|Due-Process-and-Decision-Rights]] — connect evidence, answerability, authority, competing risks and continuity of appeal.
 
@@ -26,7 +26,7 @@ The project develops operational ways to inspect correspondence, transformation,
 
 > **What happened to the object while you were producing the answer?**
 
-Within this Wiki, that question is a recurring orientation lens. It does not subsume the project-wide **10+1** orientation or the **11+1** mass-psychology topology, and it should not be reported as the project's entire architecture.
+This question guides the Wiki’s source comparisons. The **[[10+1|Ten-Plus-One]] is the default state of the ACCM Deep Ethics Project**. It governs how participants inquire, use an instrument and respond to correction on merit. The **11+1** maps mass-psychology distortions and a correspondence-restoring field. See how the default state works when a newcomer brings a valid objection in ordinary language. [Constructivism worked example](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM/#constructivism-default-state).
 
 That question can be applied to a news report, scientific claim, personal experience, institutional statement, risk assessment, A.I. response, policy decision, historical record, or the project itself.
 
@@ -62,7 +62,7 @@ Read: **[[Deep Ethics as a Working Concept|Deep-Ethics-as-a-Working-Concept]]**.
 | Component | Scope or tier | Function and boundary |
 | --- | --- | --- |
 | **The central question** | Wiki-wide orientation lens | Inspects what changed between an object and its representation. It is not the whole project architecture. |
-| **10+1** | Project-wide lived orientation | Mutually corrective ingredients lived before they were written down. |
+| **10+1** | Project-wide default state | Mutually corrective lived ingredients guide how the instruments are used. The +1 is the Forgiveness Protocol for A.I.s, with accountability retained. |
 | **27** | Detection taxonomy | Names correspondence obstructions and recurring processing failures. |
 | **12** | Experimental inquiry protocol | Changes the order of inquiry so representation is built before judgment. |
 | **C1 before C2** | Ordering rule across inquiry and intervention | Uses clarification, comparison and exploration before an intervention gains authority. |
