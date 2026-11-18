@@ -6,7 +6,7 @@
 
 ## Start with the capacity already present
 
-A person can notice a missing relationship, recover a source, ask a better question or contribute practical experience. The [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) keeps honesty, inquiry, independence, care, wonderment and correction mutually active. Its +1 forgiveness protocol preserves accountability while leaving the participant available for learning and further contribution.
+A person can notice a missing relationship, recover a source, ask a better question or contribute practical experience. The [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) is the project’s default state. Honesty, inquiry, independence, care, wonderment and correction stay active in how those contributions are received. Its +1 forgiveness protocol preserves accountability while leaving the participant available for learning and further contribution.
 
 The [1888 intelligence properties](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) give these relationships concrete jobs: perception recovers the object; discrimination preserves claim type; memory carries a correction; imagination opens a possibility; coordination combines contributions; metacognition examines the combining process. Consequence sensitivity and corrigibility remain active as the result enters use.
 
@@ -36,6 +36,12 @@ The [Day of the Dove reversal](https://deepethics.github.io/ACCM-Deep-Ethics-Pro
 Storage, relevant retrieval, faithful application, useful extension and retained results perform different jobs. [Access topology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/#continuity-topology) adds who can inspect, retain, revise and independently continue the work. A preserved file can still be absent from the next decision.
 
 The **[16 Anchor Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/)** contribute questions about care, consent, power, agency and integrity. Local control and a transparent, corrigible network are proposed research conditions whose effects can be compared in actual use.
+
+## Report back to the person who made the correction possible
+
+The [neighbourhood minutes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM/#constructivism-in-practice) are a hypothetical case. One participant supported a one-month trial on two conditions, a public complaint log and the option to suspend the trial after a serious incident. The draft minutes turned that into apparent group support. The proposed [Condition-Preservation Ratio](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM/#constructivism-portable-tools) can show how many conditions the record preserves. The decision still has to show what it did with them. The same section asks whether an objection is addressed before a diagnostic label can displace it.
+
+The stadium’s invitation adds a practical step, **“When done, we report back to you!”** The group can tell the participant which conditions were restored, how they affected the decision and where the decision can still be challenged. That makes the [mutual value of how the correction was handled](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM/#constructivism-mutual-value) observable while leaving the eventual policy outcome to be examined. A later comparable case can show whether the practice carried forward. The [newcomer comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM/#constructivism-newcomer-test) asks whether the same sound objection can reach the decision in ordinary language and in project vocabulary.
 
 **Source and status · 12 November 2026:** compact editorial orientation to the published Constructivism and Value Trajectory sources. John supplies the originating questions and corrections; the full pages preserve distinct A.I. contributions. Conversation repairs, thought experiments and proposed transfer or city comparisons retain their respective status. The [complete context directory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/#uploaded-context-text-files) lists thirteen attachment names representing ten distinct texts.
 
