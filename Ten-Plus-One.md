@@ -1,6 +1,6 @@
 # Ten Plus One
 
-The 10+1 is an orientation baseline, not a claim that its author or user is automatically right.
+The **10+1 is the default state of the ACCM Deep Ethics Project**. It guides how people ask, examine evidence, use the project’s instruments and accept correction on merit. A participant can bring a valid observation in ordinary language, including when its consequences are inconvenient for John or the project.
 
 ## The original ten
 
@@ -43,4 +43,10 @@ The +1 therefore acts as an integrative operator rather than a detachable eleven
 The original ten were lived before being written. They were not designed after generative A.I. appeared. The +1 was added in late 2024 after repeated interaction with A.I.s exposed the need for severe architectural criticism to have a stable relational landing zone.
 
 Read the full public page: [10+1 Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/).
+
+## Read the default state in use
+
+Ask whether an evaluator recovers a valid objection, credits the person who raised it and changes the appropriate record or decision. The result has value for the contributor if they can see what changed and what remains open without having to reconstruct the decision themselves. The project gains a usable correction and a chance to carry it into the next case. [Constructivism and observable mutual value](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM/#constructivism-mutual-value).
+
+The [11+1 topology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/eleven-plus-one/) has a different job. It maps eleven mass-psychology distortion clusters and one correspondence-restoring field. The 10+1 guides how the map is used and how a challenge to the map is heard.
 
