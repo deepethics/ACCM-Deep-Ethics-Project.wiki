@@ -141,6 +141,13 @@ The [Next-Concept Modeling companion case](https://deepethics.github.io/ACCM-Dee
 3. [Complete context directory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/#uploaded-context-text-files) — read the source that matters to the present object, with its contribution layers intact.
 4. [Portable comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/#portable-comparison) — proposed source-to-summary and next-action checks, including faithful no-change cases.
 
+## Deep Ethical RSI and review
+
+1. [The 2035 audit desk](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-RSI/#audit-desk) — compare the actual ballot wording with the first desk’s rule. Try a voluntary mandate, an expressly authorized requirement, and a tally with no ballot wording.
+2. [What the next case inherits](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-RSI/#what-the-next-case-inherits) — follow a repair to the next desk. Check when an objection can reach someone with authority to change the decision.
+3. [Agentic Variation Operators and the timing case](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-RSI/#agentic-variation-operators) — recover the reported kernel study and the proposed project adaptation. The timing case varies whether the user has specified the next task while holding the material being reviewed fixed.
+4. [Cold Edge-Swap and Correction-Transfer Pilot](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/cold-edge-swap-correction-transfer/) and [Correction That Travels](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Correction-That-Travels#when-the-review-process-can-learn) — keep the scoring outside the generator’s control. Record what a later reader was given before evaluating correction transfer.
+
 ## Consequential decisions and continued appeal
 
 1. [[Due Process and Decision Rights|Due-Process-and-Decision-Rights]] — locate the finding, process, proposed remedy and actual mandate.
