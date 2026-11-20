@@ -22,6 +22,12 @@ In a reading specimen John Kuhles supplied on 18 November 2026, Bing and Google 
 
 Before using the audit, check the specific claims against [C1–C2](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/), [TCoAw™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/), [valid caution and Cautionmurmelism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM/#10-valid-caution-versus-cautionmurmelism) and the [10+1 default state](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM/#constructivism-default-state). The later replies describe possible causes and introduce labels. The supplied text can establish what changed and when. Transfer to a fresh task with the source alone remains open.
 
+## When the review process can learn
+
+[Deep Ethical RSI](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-RSI/#audit-desk) turns these distinctions into a fictional city exercise. Reopening one application repairs that case. Updating the intake procedure can change what a second office does. A later appeal tests the review itself. The notice, the decision deadline and the reviewer’s power to act each affect what the appeal can change.
+
+The [proposed clarification-timing test](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-RSI/#avo-clarification-timing) applies a similar comparison to the next task in a conversation. One version leaves the user’s purpose open, another explicitly requests an attribution check, and a reworded control leaves the purpose open. The [Dual Archive](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dual-archive/) can preserve why a proposed variant was accepted or rejected. Recovery with a correction supplied and persistence in a fresh case are distinct observations. Follow the [full reading route](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Reading-Routes#deep-ethical-rsi-and-review) for the source paper and comparison conditions.
+
 ## Try it on one case
 
 - **Preserve the first object.** Keep the source wording, qualifiers, attribution, and what the reader or decision-maker could access at the time.
