@@ -109,7 +109,7 @@ The [Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HE
 
 ## New ways through the field · 3 November 2026
 
-- [[Goals, Coordination and Selection|Goals-Coordination-and-Selection]] connects the 44-goal research map, ten operational doors and dynamic +1 sketch. It keeps mission selection, raw reports, disagreement and later transformation inspectable.
+- [[Goals, Coordination and Selection|Goals-Coordination-and-Selection]] connects the [44-goal research map](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/), ten operational doors and dynamic +1 sketch. It keeps mission selection, raw reports, disagreement and later transformation inspectable.
 - [[Expansion, Dialogue and Play|Expansion-Dialogue-and-Play]] follows how a correction can open a relationship and a dialogue can generate something neither participant had supplied. The fuller [Expanding vs Flattening](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPANDING-VS-FLATTENING/) and [Same states playground on Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#same-states-mathematical-menagerie) preserve the actual encounters and repairs.
 - [Tweaking Tools](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TWEAKING-TOOLS/) connects candidate software and a small local companion to practical comparisons. [Ethical Blind Spots](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS/) makes source selection and institutional relationships examinable, including screening claims made by a sympathetic A.I.
 
