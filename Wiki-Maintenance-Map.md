@@ -53,7 +53,7 @@ Added Local AI and DeepEthicalOS as a compact orientation page, with Home, Readi
 
 ## November 3, 2026 source and orientation refresh
 
-Added **Goals, Coordination and Selection** and **Expansion, Dialogue and Play**. The Wiki now contains **27 reader-facing pages**, plus sidebar and footer. The update connects the 44-goal draft and dynamic coordination sketch, lived/relational calibration, restoration burden, the dam/topology exchange, Same states mathematical play, practical local companions, source-screening distinctions and comparative retrieval.
+Added **Goals, Coordination and Selection** and **Expansion, Dialogue and Play**. The Wiki now contains **27 reader-facing pages**, plus sidebar and footer. The update connects the [44-goal draft](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/) and dynamic coordination sketch, lived/relational calibration, restoration burden, the dam/topology exchange, Same states mathematical play, practical local companions, source-screening distinctions and comparative retrieval.
 
 The source set includes the current public goals, Expanding vs Flattening, Tweaking Tools, Ethical Blind Spots, Humor's included Same states section and Decision Ledger, together with the two mixed-status working files supplied by John on November 3. The working files were consulted selectively for the affected structures and corrections; this entry does not assert complete ingestion of their appended conversations. Earlier project figures and quoted model judgments retain their dates and attribution.
 
