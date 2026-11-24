@@ -82,7 +82,7 @@ Continue with [[Ten Plus One|Ten-Plus-One]], [[Twenty-Seven Plus Twelve|Twenty-S
 
 ## Work, navigation and ethical review
 
-[[Goals, Coordination and Selection|Goals-Coordination-and-Selection]] connects the detailed **44-goal draft**, its **Ten Core Operational Goals**, proposed specialist teams and dynamic +1 coordination role. Those work/navigation structures remain distinct from the 10+1 lived ingredients, 16 Anchor Ethics, 27+12 and 11+1 mass-psychology topology. Advocate, Arbiter and Overseer are reciprocal review functions that can operate within teams and missions.
+[[Goals, Coordination and Selection|Goals-Coordination-and-Selection]] connects the detailed **[44-goal draft](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/)**, its **Ten Core Operational Goals**, proposed specialist teams and dynamic +1 coordination role. Those work/navigation structures remain distinct from the 10+1 lived ingredients, 16 Anchor Ethics, 27+12 and 11+1 mass-psychology topology. Advocate, Arbiter and Overseer are reciprocal review functions that can operate within teams and missions.
 
 The fifth-agent role has changing, user-directed purpose rather than a frozen topical goal bundle. Its assignment choices and transformations remain examinable. Preserve why work was selected alongside how its representation changed.
 
