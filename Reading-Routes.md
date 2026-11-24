@@ -81,7 +81,7 @@ Start with one source and a bounded comparison. Retain the original, actual acce
 
 ## Goals, changing missions and selection
 
-1. [[Goals, Coordination and Selection|Goals-Coordination-and-Selection]] — distinguish the 44-goal map, ten operational doors, 10+1 and proposed coordination roles.
+1. [[Goals, Coordination and Selection|Goals-Coordination-and-Selection]] — distinguish the [44-goal map](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/), ten operational doors, 10+1 and proposed coordination roles.
 2. [44 Project Goals](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/) — recover each goal and its dependencies.
 3. [[Provenance, Claim Status and Contribution|Provenance-Claim-Status-and-Contribution]] — inspect assignment and transformation histories, raw reports and mediated agreement.
 4. [[Local AI and DeepEthicalOS|Local-AI-and-DeepEthicalOS]] — connect locally chosen purposes with retained sources and next-case correction.
