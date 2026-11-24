@@ -54,7 +54,7 @@ GitHub stores this Wiki in a separate Git repository: `https://github.com/deepet
 | Institutional source relationships and screening claims | [Ethical Blind Spots](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS/) |
 | Comparative retrieval and correction of an erroneous defect attribution | [Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) |
 
-The working files supplied for this refresh include an extended Cold-Start Extraction Pack and the 44-goals/ten-operational-goals/team compilation. They are mixed-status recovery material: dated core, later developments, originating comments, attributed model responses and corrections. Use the public sources above for current wording; preserve the date and contribution layer when drawing on an older passage.
+The working files supplied for this refresh include an extended Cold-Start Extraction Pack and the [44-goals](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/)/ten-operational-goals/team compilation. They are mixed-status recovery material: dated core, later developments, originating comments, attributed model responses and corrections. Use the public sources above for current wording; preserve the date and contribution layer when drawing on an older passage.
 
 The live HTML, its included source files and the dated PDF can represent different edition states. Follow the page's displayed PDF snapshot date and source history when a later section is absent from that snapshot.
 
