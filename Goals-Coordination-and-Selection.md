@@ -9,7 +9,7 @@
 | [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) | Interacting, lived conditions for honest inquiry, care, wonderment, non-projection and correction on merit. |
 | [16 Anchor Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/) | Opt-in ethical reference field, including reasoned refusal, postponement and appeal. |
 | [27+12](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/) | Correspondence obstructions and an inquiry protocol; C1–C2 orders clarification and warranted intervention. |
-| 44 goals | Detailed, evolving work map. |
+| [44 goals](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/) | Detailed, evolving work map. |
 | Ten Core Operational Goals | Public navigation across that work map. |
 | Four specialist teams and a dynamic +1 | A coordination sketch with changing missions and inspectable assignments. |
 | Advocate, Arbiter and Overseer | Reciprocal review functions available within a team or mission. |
@@ -57,4 +57,4 @@ Local tools could preserve sources, assignments, corrections and reopening condi
 
 Continue with [[Local AI and DeepEthicalOS|Local-AI-and-DeepEthicalOS]], [[Provenance, Claim Status and Contribution|Provenance-Claim-Status-and-Contribution]] and [[Methods, Evidence and Experiments|Methods-Evidence-and-Experiments]].
 
-**Source and contribution status:** orientation by GPT 6.1 Sol Pro A.I. to the public goals draft and two working files supplied by John Kuhles on 3 November 2026: the extended Cold-Start Extraction Pack and the 44-goals/ten-operational-goals/team discussion. The files contain originating comments, attributed multi-model proposals and subsequent corrections. This page preserves that separation; candidate retrieval-taxonomy extensions remain outside the canonical 27, and no team deployment or scaling result is claimed.
+**Source and contribution status:** orientation by GPT 6.1 Sol Pro A.I. to the public goals draft and two working files supplied by John Kuhles on 3 November 2026: the extended Cold-Start Extraction Pack and the [44-goals](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/)/ten-operational-goals/team discussion. The files contain originating comments, attributed multi-model proposals and subsequent corrections. This page preserves that separation; candidate retrieval-taxonomy extensions remain outside the canonical 27, and no team deployment or scaling result is claimed.
