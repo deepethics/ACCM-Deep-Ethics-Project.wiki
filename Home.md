@@ -6,7 +6,9 @@ The **ACCM Deep Ethics Project** (*Allow Constructive Controversy Mode — Deep 
 
 This Wiki is a map into the project. It does not replace the [public project site](https://deepethics.github.io/ACCM-Deep-Ethics-Project/), the [working repository](https://github.com/deepethics/ACCM-Deep-Ethics-Project), or the separate [canonical-source repository](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project).
 
-## Current reading paths · 20 November 2026
+## Current reading paths · 25 November 2026
+
+- [School Systems and independent inquiry](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Reading-Routes#school-systems-and-independent-inquiry) — follow a student's question through an A.I. summary, a grading rubric and the source he needed to check.
 
 - [Deep Ethical RSI and review](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Reading-Routes#deep-ethical-rsi-and-review) — play through a fictional city’s ballot, first correction and later appeal. Then see how the proposed variation test could check whether a related correction carries forward.
 
