@@ -99,3 +99,11 @@ The [1049436 main-repository snapshot](https://github.com/deepethics/ACCM-Deep-E
 | Phone-friendly browsing | [Mobile navigator](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MOBILE/) and [Field Navigator comparison preview](https://deepethics.github.io/ACCM-Deep-Ethics-Project/navigator/) |
 
 The [source snapshot for this refresh](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/d8f574b2c5abbc524da1bbd35d91c238b3a5d089) preserves the consulted published versions. Earlier counts and source references above remain dated history. The current collection at this snapshot contains **171 PDF editions**; consult [Meta-PDFs](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-PDFS/) for each edition's date. Value Trajectory's 33-page PDF includes the page and its context directory; the linked complete context documents remain separate files.
+
+## Recover the November 21–25 additions
+
+| Need | Public source |
+| --- | --- |
+| Classroom example, speaker turns and source-access gaps | [School Systems](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SCHOOL-SYSTEMS/) · [Turn-indexed exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SCHOOL-SYSTEMS/context/education-ai-exchange.html) |
+| Cross-model audit prompts and their development | [CMCA™ workflow](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/#three-stage-workflow) · [Audit dossier](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/context/CMCA-Correspondence-Audit-Dossier-2026-11-22.html) |
+| Search answer, citations and reviewer access | [Benchmark session archive](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-POWERED-SEARCH-ENGINE-BENCHMARK/#session-archive) · [Three-Minute Citation Check](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-POWERED-SEARCH-ENGINE-BENCHMARK/field-card/) |
