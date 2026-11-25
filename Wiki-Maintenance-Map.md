@@ -88,3 +88,9 @@ Updated Reading Routes, Sources and Recovery Routes, Provenance/Claim Status/Con
 The refresh connects the five developed pages, complete context readers, the fifth transcript and the two navigation artifacts. It preserves the canonical 10+1 and 27+12 pages, the Grokipedia proposal packet, earlier dated source counts and distinct contributor labels. Working retrieval handles retain their status; model identity conflicts remain unresolved where the source leaves them unresolved. Proposed comparisons remain proposed.
 
 **Maintenance triggers:** carry a changed source into the affected compact explanation; distinguish invitation from requirement, adoption of a correction from authorship, a control failure from a broad forecast, and a navigation artifact from an implemented local intelligence system. Preserve a real no-change finding. Verify prepared wording against a fresh Wiki fetch and include both repositories and the pre-update Wiki in a combined backup.
+
+## November 25, 2026 · School Systems, cross-model audit and search evidence
+
+Home and Reading Routes lead into the fictional classroom case and the dated education exchange. Methods, Evidence and Experiments links the Cross-Model Correspondence Audit workflow and the early search benchmark records. Sources and Recovery Routes gives direct access to the original public materials. Follow the [Decision Ledger](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/) when a change affects the fictional case, the audit protocol or the benchmark’s evidence status.
+
+Main repository source baseline: [a1dc694](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/a1dc694b807f0047d75f13cabe190395e89698fa).
