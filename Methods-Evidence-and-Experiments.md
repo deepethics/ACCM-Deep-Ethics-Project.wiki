@@ -127,3 +127,13 @@ The [Academia comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/
 The fifth [YouTube transcript](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/#diary-ai-risk-transcript) adds an attributed discussion of competing A.I. risks. Its [decision-rights comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/#ai-risk-decision-rights) separates a failed control, a warranted intervention and a broader forecast. A candidate opening record can retain what each speaker knew, proposed and would reconsider.
 
 All these comparisons can yield useful preservation, material drift, deterioration, no material gain or an unresolved result. Follow the full sources before executing a trial; this Wiki refresh reports no new empirical run.
+
+## Cross-Model Correspondence Audit
+
+Give two models the same source and account. Preserve their independent first passes, swap the audits for verification, and reconcile each finding against the original. Check whether a corrected excerpt also preserves the conditions a reader needs before acting. The working protocol includes a synthetic example and a proposed newsroom pilot.
+
+[CMCA™ workflow](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/#three-stage-workflow) · [Audit dossier](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/context/CMCA-Correspondence-Audit-Dossier-2026-11-22.html)
+
+## Search-answer citation and access checks
+
+The early [A.I. Powered Search Engine Benchmark archive](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-POWERED-SEARCH-ENGINE-BENCHMARK/#session-archive) preserves a Yahoo Scout exchange, separate model reviews and ledgers recording citation occurrences and reviewer access. Trace the original question, answer wording, citation destination and later repair before comparing findings. The archive documents early data collection for a proposed comparison.
