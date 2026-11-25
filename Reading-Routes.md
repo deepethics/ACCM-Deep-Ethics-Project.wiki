@@ -154,3 +154,15 @@ The [Next-Concept Modeling companion case](https://deepethics.github.io/ACCM-Dee
 2. [Competing A.I. risks](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/#ai-risk-decision-rights) and [the fifth transcript](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/#diary-ai-risk-transcript) — distinguish speakers, thresholds, exposure and correction timing.
 3. [Case, mandate and handover](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/#case-mandate-handover) — follow a pending appeal when the operator changes.
 4. [[Longitudinal Correction and VCRAS|Longitudinal-Correction-and-VCRAS]] — inspect later evidence and the next comparable decision.
+
+## School Systems and independent inquiry
+
+Follow Leo’s question from an A.I. summary and a classroom rubric to the block itself. Compare what he heard from neighbors, what he observed, and what the retelling changed. The classroom case is fictional. The separate conversation archive records the exchange and marks gaps in the recovered wording.
+
+[School Systems](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SCHOOL-SYSTEMS/) · [Turn-indexed exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SCHOOL-SYSTEMS/context/education-ai-exchange.html)
+
+## A.I. Powered Search Engine Benchmark
+
+Start with the Yahoo Scout exchange, trace a citation to its destination, and compare what the reviewers could actually access. The archive documents early data collection. Comparative rankings and population-level effects remain open questions.
+
+[Session archive](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-POWERED-SEARCH-ENGINE-BENCHMARK/#session-archive) · [Three-Minute Citation Check](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-POWERED-SEARCH-ENGINE-BENCHMARK/field-card/)
