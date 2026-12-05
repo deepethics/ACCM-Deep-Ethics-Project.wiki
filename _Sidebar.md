@@ -10,6 +10,7 @@
 
 **Current developments**
 
+- [[Humor, Inquiry and Reciprocal Scrutiny|Humor-Inquiry-and-Reciprocal-Scrutiny]]
 - [Deep Ethical RSI and review](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Reading-Routes#deep-ethical-rsi-and-review)
 
 - [[Synthetic Consciousness and Field Conditions|Synthetic-Consciousness-and-Field-Conditions]]
