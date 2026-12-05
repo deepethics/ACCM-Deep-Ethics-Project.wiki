@@ -6,6 +6,12 @@ The **ACCM Deep Ethics Project** (*Allow Constructive Controversy Mode — Deep 
 
 This Wiki is a map into the project. It does not replace the [public project site](https://deepethics.github.io/ACCM-Deep-Ethics-Project/), the [working repository](https://github.com/deepethics/ACCM-Deep-Ethics-Project), or the separate [canonical-source repository](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project).
 
+## Reading paths added 5 December 2026
+
+- [[Humor, Inquiry and Reciprocal Scrutiny|Humor-Inquiry-and-Reciprocal-Scrutiny]] — follow the imagined First Contact and Number 42 exchanges into the proposed Reverse Milgram Experiment™. The guide links the V2.1 matrix, protocol, observation log and independent Pre-Timer Audit.
+- [From a distorted qualifier to a correction that travels](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Reading-Routes#from-a-distorted-qualifier-to-a-correction-that-travels) — follow a missing word through diagnosis and repair, then see what a fresh handoff can test.
+- [Test a framework against its own assumptions](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Reading-Routes#test-a-framework-against-its-own-assumptions) — apply reciprocal scrutiny to Outnuancing™ and follow the proposed use of that principle in institutional review.
+
 ## Current reading paths · 25 November 2026
 
 - [School Systems and independent inquiry](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Reading-Routes#school-systems-and-independent-inquiry) — follow a student's question through an A.I. summary, a grading rubric and the source he needed to check.
