@@ -1,5 +1,17 @@
 # Reading Routes
 
+## From a distorted qualifier to a correction that travels
+
+1. [Fixing Correspondence Distortions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANDIDATE-CLUSTERS/#fixing-correspondence-distortions) — recover “seems” in the Sensemaking Trajectory example and identify what its omission changed.
+2. [Attributes Taxonomy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ATTRIBUTES-TAXONOMY/#attribute-correction) — follow the work from representational fidelity to repair and transfer. The table counts fourteen coded lead attributes. The repair pathway connects those operations across clusters.
+3. [Epistemology 2.0™ cold handoff](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/#testing-a-cold-handoff) and [[Correction That Travels|Correction-That-Travels]] — distinguish source availability, verified exposure, a repair in the current reply and a later comparable use. Keep the scope of any finding attached.
+
+## Test a framework against its own assumptions
+
+1. [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/#what-the-operation-preserves) — examine whether the frame captures the relationships the inquiry depends on. Apply the same question to the frame audit.
+2. [Humor’s December 4 exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#recursive-rigor-comedy-2026-12-04) and [[Humor, Inquiry and Reciprocal Scrutiny|Humor-Inquiry-and-Reciprocal-Scrutiny]] — see how a punchline can expose a simplification or open a new question, then follow that question into a candidate experiment.
+3. [Reciprocal audits](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ALIENATING-REAL-ETHICS/#reciprocal-audit) and [the Universal Open Letter](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ALIENATING-REAL-ETHICS/#universal-open-letter) — examine the recorded exchanges and the proposal for independent contributions followed by shared review.
+
 ## Fifteen-minute orientation
 
 1. [[Deep Ethics as a Working Concept|Deep-Ethics-as-a-Working-Concept]]
