@@ -1,4 +1,4 @@
-## ACCM Deep Ethics Project
+## ACCM Deep Ethics Project™
 
 **Orientation**
 
@@ -10,6 +10,7 @@
 
 **Current developments**
 
+- [[December Publications and Correction Routes|December-Publications-and-Correction-Routes]]
 - [[Humor, Inquiry and Reciprocal Scrutiny|Humor-Inquiry-and-Reciprocal-Scrutiny]]
 - [Deep Ethical RSI and review](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Reading-Routes#deep-ethical-rsi-and-review)
 
