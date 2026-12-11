@@ -1,10 +1,14 @@
-# ACCM Deep Ethics Project Wiki
+# ACCM Deep Ethics Project™ Wiki
 
 > **Orientation and recovery layer — early BETA, corrigible, and source-linked**
 
 The **ACCM Deep Ethics Project** (*Allow Constructive Controversy Mode — Deep Ethics Project*) investigates what happens between an object and the representation produced about it—especially when human beings, institutions, media systems, or A.I.s classify, summarize, correct, caution, approve, reject, or act.
 
 This Wiki is a map into the project. It does not replace the [public project site](https://deepethics.github.io/ACCM-Deep-Ethics-Project/), the [working repository](https://github.com/deepethics/ACCM-Deep-Ethics-Project), or the separate [canonical-source repository](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project).
+
+## Reading paths added 11 December 2026
+
+[[December Publications and Correction Routes|December-Publications-and-Correction-Routes]] connects three new public pages. Follow a correction from observation to funding in the A–K thought experiment, examine the conditions that shape inquiry in *Psychology The Mother of all Mothers™*, or compare the transcript and research records in *AI Upgrading Itself via Private Notes?* The guide also links the current Attributes Taxonomy™ and Candidate Clusters.
 
 ## Reading paths added 5 December 2026
 
