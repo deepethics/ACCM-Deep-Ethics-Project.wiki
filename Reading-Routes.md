@@ -1,5 +1,9 @@
 # Reading Routes
 
+## Follow a correction from discovery to use
+
+Start with [[December Publications and Correction Routes|December-Publications-and-Correction-Routes]]. Choose a case where a correction has to travel through public reporting, a research process or the records from which future models may learn. Follow the source through to a decision or comparable later task and ask what evidence establishes that it arrived and made a difference.
+
 ## From a distorted qualifier to a correction that travels
 
 1. [Fixing Correspondence Distortions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANDIDATE-CLUSTERS/#fixing-correspondence-distortions) — recover “seems” in the Sensemaking Trajectory example and identify what its omission changed.
